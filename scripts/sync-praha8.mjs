@@ -1206,7 +1206,8 @@ async function crawlPagedHtml(browser,startUrl,{maxPages=250,mouseFallback=false
   const page=await browser.newPage();
   const pages=[];
   try{
-    await page.goto(startUrl,{waitUntil:'domcontentloaded',timeout:60000});
+    const response=await page.goto(startUrl,{waitUntil:'domcontentloaded',timeout:60000});
+    if(response&&!response.ok())throw new Error('HTTP '+response.status()+' '+startUrl);
     let pageNo=1;
     const signatures=new Set();
     while(pageNo<=maxPages){
@@ -1327,27 +1328,77 @@ async function crawlPagedHtml(browser,startUrl,{maxPages=250,mouseFallback=false
 }
 
 async function syncInfo106(browser){
-  const indexUrl='https://m.praha8.cz/poskytovani-informaci-dle-zakona-c-106-1999-sb-o-svobodnem-pristupu-k-informacim.html';
-  const index=await get(indexUrl);
-  const years=[...index.matchAll(/href=["']([^"']+)["'][^>]*>\s*Poskytnut[eé]\s+informace\s+(20\d{2})/gi)]
-    .map(m=>({year:Number(m[2]),url:absolute(m[1],indexUrl)})).filter(x=>x.year>=2007);
-  const uniq=[...new Map(years.map(x=>[x.year,x])).values()].sort((a,b)=>b.year-a.year);
-  const items=[],seenItems=new Set();
-  for(const y of uniq){
-    const pages=await crawlPagedHtml(browser,y.url,{maxPages:100});
-    console.log(`      ${y.year}: ${pages.length} stran`);
-    for(const pg of pages){
-      for(const m of pg.html.matchAll(/<a\b[^>]*href=["']([^"']+)["'][^>]*>\s*(?:<[^>]+>\s*)*Žádost o poskytnutí informace\s+20\d{2}[\s\S]*?<\/a>/gi)){
-        const url=absolute(m[1],pg.url); if(seenItems.has(url))continue; seenItems.add(url);
-        const around=pg.html.slice(m.index,Math.min(pg.html.length,m.index+2200));
-        const text=clean(around); const date=(text.match(/\b(\d{1,2}\.\s*\d{1,2}\.\s*20\d{2})\b/)||[])[1]||'';
-        const desc=text.replace(/^.*?Žádost o poskytnutí informace\s+20\d{2}\s*/i,'').replace(/\s+(?:Mohlo by vás|Odpověď:).*$/i,'').trim();
-        items.push({year:y.year,date:isoDate(date),title:desc||`Žádost o poskytnutí informace ${y.year}`,url});
+  const file=resolve(root,'data/info106.json');
+  const previous=existsSync(file)?JSON.parse(await readFile(file,'utf8')):[];
+  if(!Array.isArray(previous))throw new Error('Dosavadní dataset 106 není pole.');
+  const knownYears=new Set(previous.map(x=>Number(x.year)));
+  const indexUrls=[
+    'https://www.praha8.cz/Poskytovani-informaci-dle-zakona-c-106-1999-Sb-o-svobodnem-pristupu-k-informacim.html',
+    'https://m.praha8.cz/Poskytovani-informaci-dle-zakona-c-106-1999-Sb-o-svobodnem-pristupu-k-informacim.html',
+    'https://m.praha8.cz/poskytovani-informaci-dle-zakona-c-106-1999-sb-o-svobodnem-pristupu-k-informacim.html'
+  ];
+  const key=url=>{
+    const u=new URL(url);
+    if(/^(?:www|m)\.praha8\.cz$/i.test(u.hostname)&&/\/zadost-o-poskytnuti-informace-\d{4}(?:-\d+)?\.html$/i.test(u.pathname)){
+      return 'praha8.cz'+u.pathname.toLowerCase();
+    }
+    return u.href;
+  };
+  let uniq=[],lastError;
+  for(const indexUrl of indexUrls){
+    try{
+      const index=await get(indexUrl,{signal:AbortSignal.timeout(25000)});
+      const years=[];
+      for(const m of index.matchAll(/<a\b[^>]*href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi)){
+        const year=clean(m[2]).match(/^Poskytnut[eé]\s+informace\s+(20\d{2})$/i);
+        if(!year||Number(year[1])<2007||Number(year[1])>new Date().getFullYear())continue;
+        const url=new URL(m[1].replace(/&amp;/g,'&'),indexUrl);
+        if(!/^https?:$/.test(url.protocol)||!/^(?:www|m)\.praha8\.cz$/i.test(url.hostname))continue;
+        years.push({year:Number(year[1]),url:url.href});
       }
+      const found=[...new Map(years.map(x=>[x.year,x])).values()].sort((a,b)=>b.year-a.year);
+      if(!found.length||[...knownYears].some(y=>!found.some(x=>x.year===y)))throw new Error('Rozcestník 106 neobsahuje všechny dosud známé ročníky.');
+      uniq=found;console.log('   106: rozcestník '+indexUrl+' ('+uniq.length+' ročníků)');break;
+    }catch(e){lastError=e;console.warn('   106: '+indexUrl+' – '+e.message)}
+  }
+  if(!uniq.length)throw new Error('Rozcestník 106 není dostupný nebo úplný: '+lastError?.message);
+  const items=new Map(previous.map(x=>[key(x.url),x]));
+  let added=0;
+  for(const y of uniq){
+    const preferred=new URL(y.url);
+    const alternate=new URL(y.url);alternate.hostname=preferred.hostname==='www.praha8.cz'?'m.praha8.cz':'www.praha8.cz';
+    let rows=null,yearError;
+    for(const url of [...new Set([preferred.href,alternate.href])]){
+      try{
+        const pages=await crawlPagedHtml(browser,url,{maxPages:100,mouseFallback:true});
+        const found=new Map();
+        for(const pg of pages){
+          for(const m of pg.html.matchAll(/<a\b[^>]*href=["']([^"']+)["'][^>]*>\s*(?:<[^>]+>\s*)*Žádost o poskytnutí informace\s+20\d{2}[\s\S]*?<\/a>/gi)){
+            const link=new URL(m[1].replace(/&amp;/g,'&'),pg.url);
+            if(!/^https?:$/.test(link.protocol)||!/^(?:www|m)\.praha8\.cz$/i.test(link.hostname))continue;
+            const id=key(link.href);if(found.has(id))continue;
+            const around=pg.html.slice(m.index,Math.min(pg.html.length,m.index+2200));
+            const text=clean(around);const date=(text.match(/\b(\d{1,2}\.\s*\d{1,2}\.\s*20\d{2})\b/)||[])[1]||'';
+            const desc=text.replace(/^.*?Žádost o poskytnutí informace\s+20\d{2}\s*/i,'').replace(/\s+(?:Mohlo by vás|Odpověď:).*$/i,'').trim();
+            found.set(id,{year:y.year,date:isoDate(date),title:desc||'Žádost o poskytnutí informace '+y.year,url:link.href});
+          }
+        }
+        if(!found.size&&knownYears.has(y.year))throw new Error('Dříve naplněný ročník vrátil 0 žádostí.');
+        rows=found;console.log('      '+y.year+': '+pages.length+' stran, '+found.size+' žádostí');break;
+      }catch(e){yearError=e;console.warn('      106 '+y.year+': '+url+' – '+e.message)}
+    }
+    if(!rows)throw new Error('Ročník 106 '+y.year+' nelze bezpečně načíst: '+yearError?.message);
+    for(const [id,row] of rows){
+      // Zachováme již ověřené historické údaje a doplníme jen nové žádosti.
+      if(!items.has(id)){items.set(id,row);added++}
     }
   }
-  items.sort((a,b)=>(b.date||String(b.year)).localeCompare(a.date||String(a.year)));
-  await writeFile(resolve(root,'data/info106.json'),JSON.stringify(items,null,2)); return items;
+  if(!items.size)throw new Error('Import 106 neobsahuje žádné položky.');
+  const out=[...items.values()].sort((a,b)=>(b.date||String(b.year)).localeCompare(a.date||String(a.year)));
+  if(out.length<previous.length)throw new Error('Import 106 by zmenšil dosavadní dataset.');
+  await writeFile(file,JSON.stringify(out,null,2));
+  console.log('   106: '+added+' nových žádostí, historické záznamy zachovány.');
+  return out;
 }
 
 async function syncNoticeBoard(browser){
