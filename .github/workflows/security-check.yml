@@ -42,6 +42,27 @@ jobs:
         run: |
           for f in *.js scripts/*.mjs; do node --check "$f" || exit 1; done
           python3 -m compileall -q scripts
+      - name: Ověřit izolaci denních zdrojů
+        shell: bash
+        run: |
+          set -euo pipefail
+          script="$PWD/scripts/run-source-transaction.sh"
+          tmp="$(mktemp -d)"
+          trap 'rm -rf -- "$tmp"' EXIT
+          cd "$tmp"
+          mkdir data
+          echo original > data/source.json
+          bash "$script" bash -c 'echo new > data/source.json'
+          test "$(cat data/source.json)" = new
+          if bash "$script" bash -c 'echo corrupt > data/source.json; echo partial > data/partial.json; exit 7'; then
+            echo "Selhání zdroje nebylo rozpoznáno."
+            exit 1
+          else
+            test "$?" -eq 7
+          fi
+          test "$(cat data/source.json)" = new
+          test ! -e data/partial.json
+          echo "OK: úspěšný zdroj zachován, neúspěšný vrácen do původního stavu."
       - name: Kontrola závislostí
         run: npm audit --audit-level=high
       - name: Ověřit časová pásma a chování externího plánovače
