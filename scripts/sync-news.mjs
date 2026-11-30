@@ -81,6 +81,8 @@ for(const [channel,url] of LISTINGS){
   }catch(e){failures.push(`Přehled ${channel}`);console.log(`   ⚠️ Přehled · ${channel}: ${String(e.message||e)}`)}
 }
 
+if(failures.length===FEEDS.length+LISTINGS.length)throw new Error('Všechny zdroje novinek selhaly; dosavadní data nepřepisuji.');
+
 const cutoff=new Date();
 cutoff.setHours(0,0,0,0);
 cutoff.setDate(cutoff.getDate()-6);
