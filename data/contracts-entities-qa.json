@@ -1,11 +1,11 @@
 {
-  "updated": "2026-11-26T14:52:51.038Z",
+  "updated": "2026-11-30T18:24:31.943Z",
   "meta": {
     "entities": 40,
     "organizations": 37,
     "companies": 3,
-    "totalContracts": 7560,
-    "knownValueCzk": 5221462308.650001,
+    "totalContracts": 7563,
+    "knownValueCzk": 5221913432.099999,
     "validation": {
       "status": "open-data-complete",
       "p8Control": {
@@ -392,12 +392,12 @@
       "ownershipShare": "",
       "source": "https://www.praha8.cz/Servisni-stredisko-pro-spravu-svereneho-majetku-MC-Praha-8-prispevkova-organizace.html",
       "website": "https://www.praha8.cz/servisni-stredisko-pro-spravu-svereneho-majetku-mc-praha-8-prispevkova-organizace.html",
-      "total": 1804,
+      "total": 1807,
       "partners": 361,
-      "knownValueCzk": 3016298854.200001,
-      "valuedContracts": 1727,
+      "knownValueCzk": 3016749977.6500006,
+      "valuedContracts": 1730,
       "dateFrom": "1991-07-15",
-      "dateTo": "2026-11-23"
+      "dateTo": "2026-11-30"
     },
     {
       "name": "Sociální a ošetřovatelské služby Praha 8",

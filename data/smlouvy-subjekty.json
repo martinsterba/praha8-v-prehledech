@@ -1,14 +1,14 @@
 {
   "schema": 2,
-  "updated": "2026-11-26T14:52:51.038Z",
+  "updated": "2026-11-30T18:24:31.943Z",
   "source": "https://smlouvy.gov.cz/vyhledavani",
   "method": "official-live-search-daily-overlap",
   "meta": {
     "entities": 40,
     "organizations": 37,
     "companies": 3,
-    "totalContracts": 7560,
-    "knownValueCzk": 5221462308.650001,
+    "totalContracts": 7563,
+    "knownValueCzk": 5221913432.099999,
     "validation": {
       "status": "open-data-complete",
       "p8Control": {
@@ -62011,12 +62011,12 @@
       "ownershipShare": "",
       "source": "https://www.praha8.cz/Servisni-stredisko-pro-spravu-svereneho-majetku-MC-Praha-8-prispevkova-organizace.html",
       "website": "https://www.praha8.cz/servisni-stredisko-pro-spravu-svereneho-majetku-mc-praha-8-prispevkova-organizace.html",
-      "total": 1804,
+      "total": 1807,
       "partners": 361,
-      "knownValueCzk": 3016298854.200001,
-      "valuedContracts": 1727,
+      "knownValueCzk": 3016749977.6500006,
+      "valuedContracts": 1730,
       "dateFrom": "1991-07-15",
-      "dateTo": "2026-11-23",
+      "dateTo": "2026-11-30",
       "partnerList": [
         {
           "name": "BAB mont s.r.o.",
@@ -62110,11 +62110,11 @@
           "valuedContracts": 4
         },
         {
-          "name": "Z&D stavební společnost, s.r.o.",
+          "name": "Z&D stavební společnost, spol. s r. o.",
           "ico": "45244618",
-          "contracts": 14,
-          "knownValueCzk": 53696333.79,
-          "valuedContracts": 14
+          "contracts": 15,
+          "knownValueCzk": 53827340.49,
+          "valuedContracts": 15
         },
         {
           "name": "PIREXT PRO s.r.o.",
@@ -62803,6 +62803,13 @@
           "valuedContracts": 1
         },
         {
+          "name": "ZDIBUILD s.r.o.",
+          "ico": "24529371",
+          "contracts": 2,
+          "knownValueCzk": 1698303.92,
+          "valuedContracts": 2
+        },
+        {
           "name": "DS Servis Lipence s.r.o.",
           "ico": "17400848",
           "contracts": 4,
@@ -62856,13 +62863,6 @@
           "ico": "28882768",
           "contracts": 1,
           "knownValueCzk": 1493031.1,
-          "valuedContracts": 1
-        },
-        {
-          "name": "ZDIBUILD s.r.o.",
-          "ico": "24529371",
-          "contracts": 1,
-          "knownValueCzk": 1454518.81,
           "valuedContracts": 1
         },
         {
@@ -63090,6 +63090,13 @@
           "valuedContracts": 3
         },
         {
+          "name": "LightPlus8 s r.o.",
+          "ico": "28406591",
+          "contracts": 3,
+          "knownValueCzk": 683642.74,
+          "valuedContracts": 3
+        },
+        {
           "name": "Softballový klub Joudrs Praha",
           "ico": "67365582",
           "contracts": 2,
@@ -63129,13 +63136,6 @@
           "ico": "45313067",
           "contracts": 2,
           "knownValueCzk": 617253,
-          "valuedContracts": 2
-        },
-        {
-          "name": "LightPlus8 s r.o.",
-          "ico": "28406591",
-          "contracts": 2,
-          "knownValueCzk": 607311.1,
           "valuedContracts": 2
         },
         {
@@ -64548,6 +64548,90 @@
       ],
       "contracts": [
         {
+          "id": "40551814",
+          "idContract": "38147858",
+          "url": "https://smlouvy.gov.cz/smlouva/40551814",
+          "subject": "Havarijní oprava hliníkové konstrukce na třech tazích na jevišti velkého sálu KD, KD Ládví, Burešova 1661/2, Praha 8 - Kobylisy",
+          "published": "2026-11-30",
+          "signed": "2026-11-30",
+          "valueCzk": 76331.64,
+          "valueVatCzk": 76331.64,
+          "valueNoVatCzk": 63084,
+          "counterparties": [
+            {
+              "name": "LightPlus8 s r.o.",
+              "ico": "28406591",
+              "box": ""
+            }
+          ],
+          "counterparty": "LightPlus8 s r.o.",
+          "publisher": "Servisní středisko pro správu svěřeného majetku Městské části Praha 8, příspěvková organizace",
+          "publisherIco": "00639524"
+        },
+        {
+          "id": "40535678",
+          "idContract": "36721590",
+          "url": "https://smlouvy.gov.cz/smlouva/40535678",
+          "subject": "Rekonstrukce - Renovace venkovního schodiště ZŠ , Ústavní Hlivická 400 Praha 8 - 181 00",
+          "published": "2026-11-27",
+          "signed": "2026-08-11",
+          "valueCzk": 1454518.81,
+          "valueVatCzk": 1454518.81,
+          "valueNoVatCzk": 1202081.66,
+          "counterparties": [
+            {
+              "name": "ZDIBUILD s.r.o.",
+              "ico": "24529371",
+              "box": ""
+            }
+          ],
+          "counterparty": "ZDIBUILD s.r.o.",
+          "publisher": "Servisní středisko pro správu svěřeného majetku Městské části Praha 8, příspěvková organizace",
+          "publisherIco": "00639524"
+        },
+        {
+          "id": "40535782",
+          "idContract": "38132150",
+          "url": "https://smlouvy.gov.cz/smlouva/40535782",
+          "subject": "Dodatek č. 1 ke smlouvě Rekonstrukce - Renovace venkovního schodiště ZŠ Ústavní, Hlivická 400, 181 00 Praha 8",
+          "published": "2026-11-27",
+          "signed": "2026-11-27",
+          "valueCzk": 243785.11,
+          "valueVatCzk": 243785.11,
+          "valueNoVatCzk": 201475.3,
+          "counterparties": [
+            {
+              "name": "ZDIBUILD s.r.o.",
+              "ico": "24529371",
+              "box": "58gwxw5"
+            }
+          ],
+          "counterparty": "ZDIBUILD s.r.o.",
+          "publisher": "Servisní středisko pro správu svěřeného majetku Městské části Praha 8, příspěvková organizace",
+          "publisherIco": "00639524"
+        },
+        {
+          "id": "40535470",
+          "idContract": "38131862",
+          "url": "https://smlouvy.gov.cz/smlouva/40535470",
+          "subject": "Instalace tlumičů hluku do VZT, MŠ Poznaňská 32/462, 181 00 Praha 8 - Bohnice",
+          "published": "2026-11-27",
+          "signed": "2026-11-27",
+          "valueCzk": 131006.7,
+          "valueVatCzk": 131006.7,
+          "valueNoVatCzk": 108270,
+          "counterparties": [
+            {
+              "name": "Z&D stavební společnost, spol. s r. o.",
+              "ico": "45244618",
+              "box": ""
+            }
+          ],
+          "counterparty": "Z&D stavební společnost, spol. s r. o.",
+          "publisher": "Servisní středisko pro správu svěřeného majetku Městské části Praha 8, příspěvková organizace",
+          "publisherIco": "00639524"
+        },
+        {
           "id": "40480341",
           "idContract": "38078793",
           "url": "https://smlouvy.gov.cz/smlouva/40480341",
@@ -65768,30 +65852,6 @@
             }
           ],
           "counterparty": "Z & D stavební společnost spol. s r.o.",
-          "publisher": "Servisní středisko pro správu svěřeného majetku Městské části Praha 8, příspěvková organizace",
-          "publisherIco": "00639524"
-        },
-        {
-          "entityIco": "00639524",
-          "entityName": "Servisní středisko pro správu svěřeného majetku MČ Praha 8",
-          "entityKind": "organization",
-          "id": "39069086",
-          "idContract": "36721590",
-          "url": "https://smlouvy.gov.cz/smlouva/39069086",
-          "subject": "Rekonstrukce - Renovace venkovního schodiště ZŠ , Ústavní Hlivická 400 Praha 8 - 181 00",
-          "published": "2026-08-11",
-          "signed": "2026-08-11",
-          "valueCzk": 1454518.81,
-          "valueVatCzk": 1454518.81,
-          "valueNoVatCzk": 1202081.66,
-          "counterparties": [
-            {
-              "name": "ZDIBUILD s.r.o.",
-              "ico": "24529371",
-              "box": ""
-            }
-          ],
-          "counterparty": "ZDIBUILD s.r.o.",
           "publisher": "Servisní středisko pro správu svěřeného majetku Městské části Praha 8, příspěvková organizace",
           "publisherIco": "00639524"
         },
