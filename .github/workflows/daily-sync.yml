@@ -2,6 +2,10 @@ name: "🌙 Denní aktualizace"
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/daily-sync.yml'
   schedule:
     # Záložní plán v českém čase, automaticky zohlední CET/CEST.
     - cron: "17 6 * * *"
@@ -38,17 +42,38 @@ jobs:
         id: chrome
         uses: browser-actions/setup-chrome@48ad923757ca74d66703209fe939badbdf80f2f4 # v2
 
-      - name: "Denní zdroje Prahy 8"
+      - name: "Usnesení – nové záznamy"
+        id: resolutions_sync
+        continue-on-error: true
         env:
           PUPPETEER_EXECUTABLE_PATH: ${{ steps.chrome.outputs.chrome-path }}
-        run: |
-          node scripts/sync-praha8.mjs --usneseni-incremental --info106 --noticeboard --news --fast
-          node scripts/repair-info106-data.mjs
+        run: bash scripts/run-source-transaction.sh node scripts/sync-praha8.mjs --usneseni-incremental --fast
+
+      - name: "Informace podle zákona č. 106"
+        id: info106_sync
+        continue-on-error: true
+        env:
+          PUPPETEER_EXECUTABLE_PATH: ${{ steps.chrome.outputs.chrome-path }}
+        run: bash scripts/run-source-transaction.sh bash -c 'node scripts/sync-praha8.mjs --info106 --fast && node scripts/repair-info106-data.mjs'
+
+      - name: "Úřední deska"
+        id: noticeboard_sync
+        continue-on-error: true
+        env:
+          PUPPETEER_EXECUTABLE_PATH: ${{ steps.chrome.outputs.chrome-path }}
+        run: bash scripts/run-source-transaction.sh node scripts/sync-praha8.mjs --noticeboard --fast
+
+      - name: "Novinky"
+        id: news_sync
+        continue-on-error: true
+        run: bash scripts/run-source-transaction.sh npm run sync:news
 
       - name: "Hlasování ZMČ – nová zasedání"
+        id: voting_sync
+        continue-on-error: true
         env:
           PUPPETEER_EXECUTABLE_PATH: ${{ steps.chrome.outputs.chrome-path }}
-        run: npm run sync:voting
+        run: bash scripts/run-source-transaction.sh npm run sync:voting
 
       - name: "Zjistit stav Registru smluv"
         id: contracts
@@ -71,8 +96,7 @@ jobs:
           ok=false
           for attempt in 1 2 3; do
             echo "Registr smluv: pokus ${attempt}/3"
-            if npm run sync:contracts:daily; then
-              node scripts/repair-source-status.mjs contracts
+            if bash scripts/run-source-transaction.sh bash -c 'npm run sync:contracts:daily && node scripts/repair-source-status.mjs contracts'; then
               ok=true
               break
             fi
@@ -124,6 +148,10 @@ jobs:
           if [ "${{ job.status }}" != "success" ]; then
             echo "## ❌ Denní aktualizace selhala" >> "$GITHUB_STEP_SUMMARY"
             echo "Existující data v repozitáři nebyla nahrazena neúspěšným během." >> "$GITHUB_STEP_SUMMARY"
+          elif [ "${{ steps.resolutions_sync.outcome == 'failure' || steps.info106_sync.outcome == 'failure' || steps.noticeboard_sync.outcome == 'failure' || steps.news_sync.outcome == 'failure' || steps.voting_sync.outcome == 'failure' }}" = "true" ]; then
+            echo "## ⚠️ Denní aktualizace dokončena částečně" >> "$GITHUB_STEP_SUMMARY"
+            echo "Úspěšně načtená data byla ověřena a uložena. U neúspěšných zdrojů zůstala poslední platná data. Podrobnosti jsou v příslušných krocích." >> "$GITHUB_STEP_SUMMARY"
+            exit 1
           elif [ "${{ steps.contracts_sync.outcome }}" = "failure" ]; then
             echo "## ⚠️ Denní aktualizace dokončena bez Registru smluv" >> "$GITHUB_STEP_SUMMARY"
             echo "Ostatní denní zdroje byly zkontrolovány a případné změny uloženy. Registr smluv měl dočasný síťový výpadek a zůstala u něj poslední platná data." >> "$GITHUB_STEP_SUMMARY"
