@@ -1,6 +1,216 @@
 {
   "contracts": [
     {
+      "id": "40559498",
+      "idContract": "38155286",
+      "url": "https://smlouvy.gov.cz/smlouva/40559498",
+      "subject": "Úprava zeleně a vyčištění pozemku parc.č. 767/5 Karlín",
+      "published": "2026-12-01",
+      "signed": "2026-11-25",
+      "valueCzk": 112995.85,
+      "valueVatCzk": 112995.85,
+      "valueNoVatCzk": 93385,
+      "counterparties": [
+        {
+          "name": "PILUM s.r.o.",
+          "ico": "27385396",
+          "box": "3zxtdb5"
+        }
+      ],
+      "counterparty": "PILUM s.r.o.",
+      "publisher": "Městská část Praha 8",
+      "publisherIco": "00063797"
+    },
+    {
+      "id": "40571274",
+      "idContract": "38166634",
+      "url": "https://smlouvy.gov.cz/smlouva/40571274",
+      "subject": "Dokumentace, inženýring a zaměření objektů U Meteoru 8 a U Meteoru 10.",
+      "published": "2026-12-01",
+      "signed": "2026-11-27",
+      "valueCzk": 235500,
+      "valueVatCzk": 235500,
+      "valueNoVatCzk": 194628.1,
+      "counterparties": [
+        {
+          "name": "David Tůma, DiS.",
+          "ico": "74444247",
+          "box": "5tc9ueh"
+        }
+      ],
+      "counterparty": "David Tůma, DiS.",
+      "publisher": "Městská část Praha 8",
+      "publisherIco": "00063797"
+    },
+    {
+      "id": "40571270",
+      "idContract": "38166630",
+      "url": "https://smlouvy.gov.cz/smlouva/40571270",
+      "subject": "Oprava podlah, stropních podhledů, zdí a elektroinstalace v zasedací místnosti s kanceláří a společné chodby v suterénu U Meteoru 6, Praha 8.",
+      "published": "2026-12-01",
+      "signed": "2026-11-27",
+      "valueCzk": 591750.5,
+      "valueVatCzk": 591750.5,
+      "valueNoVatCzk": 489050,
+      "counterparties": [
+        {
+          "name": "Tříska interiéry s.r.o.",
+          "ico": "17519519",
+          "box": "47dv7w5"
+        }
+      ],
+      "counterparty": "Tříska interiéry s.r.o.",
+      "publisher": "Městská část Praha 8",
+      "publisherIco": "00063797"
+    },
+    {
+      "id": "40571254",
+      "idContract": "38166614",
+      "url": "https://smlouvy.gov.cz/smlouva/40571254",
+      "subject": "Oprava a čištění okapů a svodů na objektech Zenklova 1/35, U Meteoru 6,8,10 a Na Košince 502/1, Praha 8.",
+      "published": "2026-12-01",
+      "signed": "2026-11-30",
+      "valueCzk": 151680,
+      "valueVatCzk": 151680,
+      "valueNoVatCzk": 125355.37,
+      "counterparties": [
+        {
+          "name": "Vasyl Huk",
+          "ico": "17895316",
+          "box": "wa6dhkr"
+        }
+      ],
+      "counterparty": "Vasyl Huk",
+      "publisher": "Městská část Praha 8",
+      "publisherIco": "00063797"
+    },
+    {
+      "id": "40573126",
+      "idContract": "38168442",
+      "url": "https://smlouvy.gov.cz/smlouva/40573126",
+      "subject": "Oprava kanceláře v objektu Zenklova 1/35, Praha 8 - podlahy, stěny, stropy a elektroinstalace.",
+      "published": "2026-12-01",
+      "signed": "2026-12-01",
+      "valueCzk": 152460,
+      "valueVatCzk": 152460,
+      "valueNoVatCzk": 126000,
+      "counterparties": [
+        {
+          "name": "Tříska interiéry s.r.o.",
+          "ico": "17519519",
+          "box": "47dv7w5"
+        }
+      ],
+      "counterparty": "Tříska interiéry s.r.o.",
+      "publisher": "Městská část Praha 8",
+      "publisherIco": "00063797"
+    },
+    {
+      "id": "40573122",
+      "idContract": "38168438",
+      "url": "https://smlouvy.gov.cz/smlouva/40573122",
+      "subject": "Havarijní oprava společné kuchyně a přilehlé jídelny v objektu U Meteoru 8, Praha 8.",
+      "published": "2026-12-01",
+      "signed": "2026-12-01",
+      "valueCzk": 172000,
+      "valueVatCzk": 172000,
+      "valueNoVatCzk": 142148.76,
+      "counterparties": [
+        {
+          "name": "Dmytro Olefir",
+          "ico": "21022186",
+          "box": "yeeu7qa"
+        }
+      ],
+      "counterparty": "Dmytro Olefir",
+      "publisher": "Městská část Praha 8",
+      "publisherIco": "00063797"
+    },
+    {
+      "id": "40573118",
+      "idContract": "38168434",
+      "url": "https://smlouvy.gov.cz/smlouva/40573118",
+      "subject": "Smlouva o nájmu prostoru sloužícího podnikání",
+      "published": "2026-12-01",
+      "signed": "2026-11-09",
+      "valueCzk": 7800000,
+      "valueVatCzk": null,
+      "valueNoVatCzk": 7800000,
+      "counterparties": [
+        {
+          "name": "Blue Hotels Group s.r.o.",
+          "ico": "22314709",
+          "box": "i4kv469"
+        }
+      ],
+      "counterparty": "Blue Hotels Group s.r.o.",
+      "publisher": "Městská část Praha 8",
+      "publisherIco": "00063797"
+    },
+    {
+      "id": "40573110",
+      "idContract": "38168426",
+      "url": "https://smlouvy.gov.cz/smlouva/40573110",
+      "subject": "Prodloužení Software Assurance Microsoft licencí",
+      "published": "2026-12-01",
+      "signed": "2026-12-01",
+      "valueCzk": 1638823.03,
+      "valueVatCzk": 1638823.03,
+      "valueNoVatCzk": 1354399.2,
+      "counterparties": [
+        {
+          "name": "SoftwareONE Czech Republic s.r.o.",
+          "ico": "24207519",
+          "box": "8fc9a92"
+        }
+      ],
+      "counterparty": "SoftwareONE Czech Republic s.r.o.",
+      "publisher": "Městská část Praha 8",
+      "publisherIco": "00063797"
+    },
+    {
+      "id": "40573046",
+      "idContract": "38168366",
+      "url": "https://smlouvy.gov.cz/smlouva/40573046",
+      "subject": "Smlouva o nájmu prostoru sloužícího podnikání",
+      "published": "2026-12-01",
+      "signed": "2026-11-03",
+      "valueCzk": 1847524.8,
+      "valueVatCzk": 1847524.8,
+      "valueNoVatCzk": 1526880,
+      "counterparties": [
+        {
+          "name": "Divadlo pod Palmovkou",
+          "ico": "00064301",
+          "box": "eeyjs6d"
+        }
+      ],
+      "counterparty": "Divadlo pod Palmovkou",
+      "publisher": "Městská část Praha 8",
+      "publisherIco": "00063797"
+    },
+    {
+      "id": "40574786",
+      "idContract": "38170046",
+      "url": "https://smlouvy.gov.cz/smlouva/40574786",
+      "subject": "484_2_Mazurská_havarijní oprava kanalizačních vpustí a výměna kalových košů_15486",
+      "published": "2026-12-01",
+      "signed": "2026-12-01",
+      "valueCzk": 90000,
+      "valueVatCzk": null,
+      "valueNoVatCzk": 90000,
+      "counterparties": [
+        {
+          "name": "Roman Pavlíček",
+          "ico": "71590820",
+          "box": ""
+        }
+      ],
+      "counterparty": "Roman Pavlíček",
+      "publisher": "Městská část Praha 8",
+      "publisherIco": "00063797"
+    },
+    {
       "id": "40470281",
       "idContract": "8813051",
       "url": "https://smlouvy.gov.cz/smlouva/40470281",
@@ -137975,9 +138185,9 @@
     {
       "name": "PILUM s.r.o.",
       "ico": "27385396",
-      "contracts": 138,
-      "knownValueCzk": 43185247.34999999,
-      "valuedContracts": 138
+      "contracts": 139,
+      "knownValueCzk": 43298243.19999999,
+      "valuedContracts": 139
     },
     {
       "name": "RTD servis, s.r.o.",
@@ -137994,18 +138204,18 @@
       "valuedContracts": 5
     },
     {
+      "name": "SoftwareONE Czech Republic s.r.o.",
+      "ico": "24207519",
+      "contracts": 54,
+      "knownValueCzk": 38378564.76,
+      "valuedContracts": 53
+    },
+    {
       "name": "Main Point Karlín II., a.s.",
       "ico": "06689515",
       "contracts": 2,
       "knownValueCzk": 37720500,
       "valuedContracts": 1
-    },
-    {
-      "name": "SoftwareONE Czech Republic s.r.o.",
-      "ico": "24207519",
-      "contracts": 53,
-      "knownValueCzk": 36739741.730000004,
-      "valuedContracts": 52
     },
     {
       "name": "TK Lokomotiva Praha, s.r.o.",
@@ -138666,6 +138876,13 @@
       "valuedContracts": 1
     },
     {
+      "name": "Blue Hotels Group s.r.o.",
+      "ico": "22314709",
+      "contracts": 1,
+      "knownValueCzk": 7800000,
+      "valuedContracts": 1
+    },
+    {
       "name": "OINOMAOS, a.s.",
       "ico": "29005621",
       "contracts": 2,
@@ -138960,6 +139177,13 @@
       "valuedContracts": 1
     },
     {
+      "name": "Roman Pavlíček",
+      "ico": "71590820",
+      "contracts": 45,
+      "knownValueCzk": 5668851.45,
+      "valuedContracts": 45
+    },
+    {
       "name": "Osmá správa majetku a služeb a.s.",
       "ico": "04650522",
       "contracts": 35,
@@ -138995,13 +139219,6 @@
       "valuedContracts": 5
     },
     {
-      "name": "Roman Pavlíček",
-      "ico": "71590820",
-      "contracts": 44,
-      "knownValueCzk": 5578851.45,
-      "valuedContracts": 44
-    },
-    {
       "name": "Bau Franz s.r.o.",
       "ico": "03664881",
       "contracts": 32,
@@ -139035,6 +139252,13 @@
       "contracts": 16,
       "knownValueCzk": 5381838,
       "valuedContracts": 16
+    },
+    {
+      "name": "Tříska interiéry s.r.o.",
+      "ico": "17519519",
+      "contracts": 11,
+      "knownValueCzk": 5376633.19,
+      "valuedContracts": 11
     },
     {
       "name": "Presto - Meat market s.r.o.",
@@ -139196,13 +139420,6 @@
       "contracts": 7,
       "knownValueCzk": 4650940,
       "valuedContracts": 7
-    },
-    {
-      "name": "Tříska interiéry s.r.o.",
-      "ico": "17519519",
-      "contracts": 9,
-      "knownValueCzk": 4632422.69,
-      "valuedContracts": 9
     },
     {
       "name": "Spolek Fitness-center Báry a Hanky Šulcové",
@@ -140588,6 +140805,13 @@
       "ico": "05065488",
       "contracts": 1,
       "knownValueCzk": 1852026,
+      "valuedContracts": 1
+    },
+    {
+      "name": "Divadlo pod Palmovkou",
+      "ico": "00064301",
+      "contracts": 1,
+      "knownValueCzk": 1847524.8,
       "valuedContracts": 1
     },
     {
@@ -142040,6 +142264,13 @@
       "valuedContracts": 1
     },
     {
+      "name": "Vasyl Huk",
+      "ico": "17895316",
+      "contracts": 6,
+      "knownValueCzk": 895547,
+      "valuedContracts": 6
+    },
+    {
       "name": "JOVICA MICESKI, 1975",
       "ico": "",
       "contracts": 1,
@@ -142129,6 +142360,13 @@
       "contracts": 5,
       "knownValueCzk": 866555.2,
       "valuedContracts": 5
+    },
+    {
+      "name": "Dmytro Olefir",
+      "ico": "21022186",
+      "contracts": 7,
+      "knownValueCzk": 855647,
+      "valuedContracts": 7
     },
     {
       "name": "XANADU a.s.",
@@ -142418,13 +142656,6 @@
       "valuedContracts": 2
     },
     {
-      "name": "Vasyl Huk",
-      "ico": "17895316",
-      "contracts": 5,
-      "knownValueCzk": 743867,
-      "valuedContracts": 5
-    },
-    {
       "name": "Architecture invest s.r.o.",
       "ico": "27390292",
       "contracts": 3,
@@ -142563,13 +142794,6 @@
       "contracts": 3,
       "knownValueCzk": 687960,
       "valuedContracts": 2
-    },
-    {
-      "name": "Dmytro Olefir",
-      "ico": "21022186",
-      "contracts": 6,
-      "knownValueCzk": 683647,
-      "valuedContracts": 6
     },
     {
       "name": "HŘIŠTĚ REJ HER, s.r.o.",
@@ -143172,6 +143396,13 @@
       "contracts": 3,
       "knownValueCzk": 524866.54,
       "valuedContracts": 3
+    },
+    {
+      "name": "David Tůma, DiS.",
+      "ico": "74444247",
+      "contracts": 4,
+      "knownValueCzk": 524645,
+      "valuedContracts": 4
     },
     {
       "name": "František Poláček",
@@ -144593,13 +144824,6 @@
       "contracts": 1,
       "knownValueCzk": 291779.4,
       "valuedContracts": 1
-    },
-    {
-      "name": "David Tůma, DiS.",
-      "ico": "74444247",
-      "contracts": 3,
-      "knownValueCzk": 289145,
-      "valuedContracts": 3
     },
     {
       "name": "SK Ďáblové Praha z.s.",
@@ -149678,17 +149902,17 @@
     }
   ],
   "meta": {
-    "total": 6570,
+    "total": 6580,
     "complete": true,
     "historyComplete": true,
     "scope": "full-history",
     "dateFrom": "2007-05-09",
     "dateTo": "2026-12-31",
     "dateLabel": "celá historie Registru smluv",
-    "knownValueCzk": 6893031028.509995,
-    "valuedContracts": 5805,
-    "partners": 1690,
-    "updated": "2026-11-30T18:24:31.943Z",
+    "knownValueCzk": 6905823762.689996,
+    "valuedContracts": 5815,
+    "partners": 1692,
+    "updated": "2026-12-01T23:57:19.460Z",
     "source": "https://data.smlouvy.gov.cz/index.xml",
     "method": "official-live-search-daily-overlap",
     "dumps": 124,

@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "updated": "2026-11-30T18:24:31.943Z",
+  "updated": "2026-12-01T23:57:19.460Z",
   "source": "https://smlouvy.gov.cz/vyhledavani",
   "method": "official-live-search-daily-overlap",
   "meta": {
     "entities": 40,
     "organizations": 37,
     "companies": 3,
-    "totalContracts": 7563,
-    "knownValueCzk": 5221913432.099999,
+    "totalContracts": 7565,
+    "knownValueCzk": 5222148391.119999,
     "validation": {
       "status": "open-data-complete",
       "p8Control": {
-        "current": 6570
+        "current": 6580
       },
       "note": "Denní kontrola používá živé vyhledávání Registru smluv v okně 5 dní; historický základ se při denním běhu nestahuje."
     }
@@ -124983,12 +124983,12 @@
       "ownershipShare": "",
       "source": "https://www.praha8.cz/Zakladni-skola-a-materska-skola-Ustavni-Praha-8-Hlivicka-1.html",
       "website": "http://www.zs-ustavni.cz/",
-      "total": 236,
-      "partners": 134,
-      "knownValueCzk": 43750613.169999994,
-      "valuedContracts": 214,
+      "total": 238,
+      "partners": 135,
+      "knownValueCzk": 43985572.19,
+      "valuedContracts": 216,
       "dateFrom": "2016-09-08",
-      "dateTo": "2026-11-20",
+      "dateTo": "2026-11-27",
       "partnerList": [
         {
           "name": "S com ENERGO s.r.o.",
@@ -125432,6 +125432,13 @@
           "valuedContracts": 1
         },
         {
+          "name": "Smarty CZ a.s.",
+          "ico": "24228991",
+          "contracts": 1,
+          "knownValueCzk": 171843,
+          "valuedContracts": 1
+        },
+        {
           "name": "Vladimír Schwarz",
           "ico": "",
           "contracts": 1,
@@ -125521,6 +125528,13 @@
           "contracts": 1,
           "knownValueCzk": 136695.94,
           "valuedContracts": 1
+        },
+        {
+          "name": "Lukáš Tesař",
+          "ico": "43035817",
+          "contracts": 2,
+          "knownValueCzk": 136558.02,
+          "valuedContracts": 2
         },
         {
           "name": "Středisko ekologické výchovy Libereckého kraje, příspěvková organizace",
@@ -125775,13 +125789,6 @@
           "valuedContracts": 1
         },
         {
-          "name": "Lukáš Tesař",
-          "ico": "43035817",
-          "contracts": 1,
-          "knownValueCzk": 73442,
-          "valuedContracts": 1
-        },
-        {
           "name": "Hybaj s.r.o.",
           "ico": "28633474",
           "contracts": 1,
@@ -125930,6 +125937,48 @@
         }
       ],
       "contracts": [
+        {
+          "id": "40574050",
+          "idContract": "38169314",
+          "url": "https://smlouvy.gov.cz/smlouva/40574050",
+          "subject": "Objednávka - nákup Apple iPad",
+          "published": "2026-12-01",
+          "signed": "2026-11-27",
+          "valueCzk": 171843,
+          "valueVatCzk": 171843,
+          "valueNoVatCzk": 142019.01,
+          "counterparties": [
+            {
+              "name": "Smarty CZ a.s.",
+              "ico": "24228991",
+              "box": "tikbdia"
+            }
+          ],
+          "counterparty": "Smarty CZ a.s.",
+          "publisher": "Základní škola a mateřská škola Ústavní, Praha 8, Hlivická 1",
+          "publisherIco": "60433337"
+        },
+        {
+          "id": "40574218",
+          "idContract": "38169482",
+          "url": "https://smlouvy.gov.cz/smlouva/40574218",
+          "subject": "Objednávka - oprava varného kotle",
+          "published": "2026-12-01",
+          "signed": "2026-10-12",
+          "valueCzk": 63116.02,
+          "valueVatCzk": 63116.02,
+          "valueNoVatCzk": 52162,
+          "counterparties": [
+            {
+              "name": "Lukáš Tesař",
+              "ico": "43035817",
+              "box": ""
+            }
+          ],
+          "counterparty": "Lukáš Tesař",
+          "publisher": "Základní škola a mateřská škola Ústavní, Praha 8, Hlivická 1",
+          "publisherIco": "60433337"
+        },
         {
           "id": "40456373",
           "idContract": "38055457",
