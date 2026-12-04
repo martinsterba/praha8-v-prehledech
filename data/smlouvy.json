@@ -1,6 +1,174 @@
 {
   "contracts": [
     {
+      "id": "40611906",
+      "idContract": "38205678",
+      "url": "https://smlouvy.gov.cz/smlouva/40611906",
+      "subject": "Objednáváme u vás zajištění technické podpory na akcích \"Vánoční rybí polévka 2026\". Dovoz mobiliáře ze skladu U Meteoru 8, stavba stanů, stolů, audio vybavení, rozvody elektrické energie, odpadkové koše, následná demontáž, odvoz do skladu U Met",
+      "published": "2026-12-03",
+      "signed": "2026-11-20",
+      "valueCzk": 57000,
+      "valueVatCzk": 57000,
+      "valueNoVatCzk": 57000,
+      "counterparties": [
+        {
+          "name": "Tomáš Valenčík",
+          "ico": "71642099",
+          "box": "knh8quh"
+        }
+      ],
+      "counterparty": "Tomáš Valenčík",
+      "publisher": "Městská část Praha 8",
+      "publisherIco": "00063797"
+    },
+    {
+      "id": "40611894",
+      "idContract": "38205666",
+      "url": "https://smlouvy.gov.cz/smlouva/40611894",
+      "subject": "Objednáváme u vás zajištění 400 porcí (včetně misek a příborů) vánoční rybí polévky na pátek 18.12.2026 od 15.00 hod. do 18.00 hod. v Podzámčí, U Českých loděnic 6, Libeň, Praha 8 a 400 porcí (včetně misek a příborů) vánoční rybí polévky na úterý 22.12.20",
+      "published": "2026-12-03",
+      "signed": "2026-11-27",
+      "valueCzk": 52000,
+      "valueVatCzk": 52000,
+      "valueNoVatCzk": 52000,
+      "counterparties": [
+        {
+          "name": "Tomáš Valenčík",
+          "ico": "71642099",
+          "box": "knh8quh"
+        }
+      ],
+      "counterparty": "Tomáš Valenčík",
+      "publisher": "Městská část Praha 8",
+      "publisherIco": "00063797"
+    },
+    {
+      "id": "40611890",
+      "idContract": "38205662",
+      "url": "https://smlouvy.gov.cz/smlouva/40611890",
+      "subject": "Objednáváme u vás technické zajištění akce \"Starobohnické vánoční těšení 2026\", která se koná dne 6.12.2026 (převoz mobiliáře ze skladu U Meteoru do Starých Bohnic, stavba dřevěných stánků, nůžkových stanů, rozmístění, rozvod elektrických kabelů",
+      "published": "2026-12-03",
+      "signed": "2026-11-30",
+      "valueCzk": 67000,
+      "valueVatCzk": 67000,
+      "valueNoVatCzk": 67000,
+      "counterparties": [
+        {
+          "name": "Tomáš Valenčík",
+          "ico": "71642099",
+          "box": "knh8quh"
+        }
+      ],
+      "counterparty": "Tomáš Valenčík",
+      "publisher": "Městská část Praha 8",
+      "publisherIco": "00063797"
+    },
+    {
+      "id": "40619298",
+      "idContract": "38212686",
+      "url": "https://smlouvy.gov.cz/smlouva/40619298",
+      "subject": "Výměna hořákových trubic a jedné zapalovací automatiky kotle v objektu U Meteoru 6.",
+      "published": "2026-12-03",
+      "signed": "2026-12-03",
+      "valueCzk": 108891.53,
+      "valueVatCzk": 108891.53,
+      "valueNoVatCzk": 89993,
+      "counterparties": [
+        {
+          "name": "2918 s.r.o.",
+          "ico": "09080139",
+          "box": "ttwy6j7"
+        }
+      ],
+      "counterparty": "2918 s.r.o.",
+      "publisher": "Městská část Praha 8",
+      "publisherIco": "00063797"
+    },
+    {
+      "id": "40619262",
+      "idContract": "38212650",
+      "url": "https://smlouvy.gov.cz/smlouva/40619262",
+      "subject": "Objednáváme u vás zbudování spodních staveb a montáž pingpongových stolů.",
+      "published": "2026-12-03",
+      "signed": "2026-09-20",
+      "valueCzk": 114060.31,
+      "valueVatCzk": 114060.31,
+      "valueNoVatCzk": 94264.72,
+      "counterparties": [
+        {
+          "name": "ACTON s.r.o.",
+          "ico": "49679279",
+          "box": "j7jy425"
+        }
+      ],
+      "counterparty": "ACTON s.r.o.",
+      "publisher": "Městská část Praha 8",
+      "publisherIco": "00063797"
+    },
+    {
+      "id": "40616458",
+      "idContract": "38209934",
+      "url": "https://smlouvy.gov.cz/smlouva/40616458",
+      "subject": "Vytvoření objednávky na administraci JŘBU s vítězem arch. soutěže na KD Ládví.",
+      "published": "2026-12-03",
+      "signed": "2026-12-02",
+      "valueCzk": 173030,
+      "valueVatCzk": 173030,
+      "valueNoVatCzk": 143000,
+      "counterparties": [
+        {
+          "name": "KROUPALIDÉ advokátní kancelář s.r.o.",
+          "ico": "29310571",
+          "box": "ft6995h"
+        }
+      ],
+      "counterparty": "KROUPALIDÉ advokátní kancelář s.r.o.",
+      "publisher": "Městská část Praha 8",
+      "publisherIco": "00063797"
+    },
+    {
+      "id": "40596642",
+      "idContract": "38190966",
+      "url": "https://smlouvy.gov.cz/smlouva/40596642",
+      "subject": "Objednávka - služby chatbota na rok od 1.1.2027",
+      "published": "2026-12-02",
+      "signed": "2026-12-01",
+      "valueCzk": 145200,
+      "valueVatCzk": 145200,
+      "valueNoVatCzk": 120000,
+      "counterparties": [
+        {
+          "name": "nanotrix.ai, s.r.o.",
+          "ico": "22543503",
+          "box": "huvexae"
+        }
+      ],
+      "counterparty": "nanotrix.ai, s.r.o.",
+      "publisher": "Městská část Praha 8",
+      "publisherIco": "00063797"
+    },
+    {
+      "id": "40583630",
+      "idContract": "38178566",
+      "url": "https://smlouvy.gov.cz/smlouva/40583630",
+      "subject": "Objednáváme u Vás 150 ks medailí + etue samet (krabička VA 05) včetně návrhu a grafické úpravy a přípravy na akci \" 85 let od operace Anthropoid\", která se bude konat dne 27. - 29. května 2027.\nKontakt: Zdeněk Šír - 603 522 073",
+      "published": "2026-12-02",
+      "signed": "2026-11-23",
+      "valueCzk": 170000,
+      "valueVatCzk": 170000,
+      "valueNoVatCzk": 140495.87,
+      "counterparties": [
+        {
+          "name": "Luděk Musil",
+          "ico": "13831003",
+          "box": "37z73yw"
+        }
+      ],
+      "counterparty": "Luděk Musil",
+      "publisher": "Městská část Praha 8",
+      "publisherIco": "00063797"
+    },
+    {
       "id": "40559498",
       "idContract": "38155286",
       "url": "https://smlouvy.gov.cz/smlouva/40559498",
@@ -139058,6 +139226,13 @@
       "valuedContracts": 10
     },
     {
+      "name": "Tomáš Valenčík",
+      "ico": "71642099",
+      "contracts": 29,
+      "knownValueCzk": 6315000,
+      "valuedContracts": 29
+    },
+    {
       "name": "Sportovní klub Meteor Praha",
       "ico": "00538469",
       "contracts": 12,
@@ -139070,13 +139245,6 @@
       "contracts": 1,
       "knownValueCzk": 6210600,
       "valuedContracts": 1
-    },
-    {
-      "name": "Tomáš Valenčík",
-      "ico": "71642099",
-      "contracts": 26,
-      "knownValueCzk": 6139000,
-      "valuedContracts": 26
     },
     {
       "name": "PRAŽSKÉ TECHNICKÉ SLUŽBY, s.r.o.",
@@ -140304,6 +140472,13 @@
       "valuedContracts": 1
     },
     {
+      "name": "2918 s.r.o.",
+      "ico": "09080139",
+      "contracts": 2,
+      "knownValueCzk": 2369211.53,
+      "valuedContracts": 2
+    },
+    {
       "name": "Grant Thornton Consulting s.r.o.",
       "ico": "08358991",
       "contracts": 5,
@@ -140393,13 +140568,6 @@
       "contracts": 3,
       "knownValueCzk": 2263305,
       "valuedContracts": 3
-    },
-    {
-      "name": "2918 s.r.o.",
-      "ico": "09080139",
-      "contracts": 1,
-      "knownValueCzk": 2260320,
-      "valuedContracts": 1
     },
     {
       "name": "SH ČMS - Sbor dobrovolných hasičů Praha 8 - Bohnice",
@@ -142719,6 +142887,13 @@
       "valuedContracts": 1
     },
     {
+      "name": "KROUPALIDÉ advokátní kancelář s.r.o.",
+      "ico": "29310571",
+      "contracts": 2,
+      "knownValueCzk": 717530,
+      "valuedContracts": 2
+    },
+    {
       "name": "MUDr. IVANA PETRŮJOVÁ",
       "ico": "06803008",
       "contracts": 2,
@@ -143326,13 +143501,6 @@
       "contracts": 5,
       "knownValueCzk": 545000,
       "valuedContracts": 5
-    },
-    {
-      "name": "KROUPALIDÉ advokátní kancelář s.r.o.",
-      "ico": "29310571",
-      "contracts": 1,
-      "knownValueCzk": 544500,
-      "valuedContracts": 1
     },
     {
       "name": "Bytové družstvo Zenklova 162/220",
@@ -144742,6 +144910,13 @@
       "valuedContracts": 1
     },
     {
+      "name": "Luděk Musil",
+      "ico": "13831003",
+      "contracts": 2,
+      "knownValueCzk": 300000,
+      "valuedContracts": 2
+    },
+    {
       "name": "AHI CARRIER CZ s.r.o.",
       "ico": "28896599",
       "contracts": 1,
@@ -144824,6 +144999,13 @@
       "contracts": 1,
       "knownValueCzk": 291779.4,
       "valuedContracts": 1
+    },
+    {
+      "name": "nanotrix.ai, s.r.o.",
+      "ico": "22543503",
+      "contracts": 2,
+      "knownValueCzk": 290400,
+      "valuedContracts": 2
     },
     {
       "name": "SK Ďáblové Praha z.s.",
@@ -145125,6 +145307,13 @@
       "contracts": 1,
       "knownValueCzk": 250000,
       "valuedContracts": 1
+    },
+    {
+      "name": "ACTON s.r.o.",
+      "ico": "49679279",
+      "contracts": 3,
+      "knownValueCzk": 249495.61,
+      "valuedContracts": 3
     },
     {
       "name": "Spolek přátel Dětského pěveckého sboru Osmikvítek",
@@ -146219,13 +146408,6 @@
       "valuedContracts": 1
     },
     {
-      "name": "nanotrix.ai, s.r.o.",
-      "ico": "22543503",
-      "contracts": 1,
-      "knownValueCzk": 145200,
-      "valuedContracts": 1
-    },
-    {
       "name": "Občanské sdružení Sedm paprsků",
       "ico": "67365264",
       "contracts": 2,
@@ -146287,13 +146469,6 @@
       "contracts": 1,
       "knownValueCzk": 136957,
       "valuedContracts": 1
-    },
-    {
-      "name": "ACTON s.r.o.",
-      "ico": "49679279",
-      "contracts": 2,
-      "knownValueCzk": 135435.3,
-      "valuedContracts": 2
     },
     {
       "name": "Libor Suldovský",
@@ -146368,13 +146543,6 @@
     {
       "name": "DIAMOND TOUR, s.r.o.",
       "ico": "28530250",
-      "contracts": 1,
-      "knownValueCzk": 130000,
-      "valuedContracts": 1
-    },
-    {
-      "name": "Luděk MUSIL",
-      "ico": "13831003",
       "contracts": 1,
       "knownValueCzk": 130000,
       "valuedContracts": 1
@@ -149902,17 +150070,17 @@
     }
   ],
   "meta": {
-    "total": 6580,
+    "total": 6588,
     "complete": true,
     "historyComplete": true,
     "scope": "full-history",
     "dateFrom": "2007-05-09",
     "dateTo": "2026-12-31",
     "dateLabel": "celá historie Registru smluv",
-    "knownValueCzk": 6905823762.689996,
-    "valuedContracts": 5815,
+    "knownValueCzk": 6906710944.529996,
+    "valuedContracts": 5823,
     "partners": 1692,
-    "updated": "2026-12-01T23:57:19.460Z",
+    "updated": "2026-12-04T06:02:58.268Z",
     "source": "https://data.smlouvy.gov.cz/index.xml",
     "method": "official-live-search-daily-overlap",
     "dumps": 124,

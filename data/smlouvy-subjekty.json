@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "updated": "2026-12-01T23:57:19.460Z",
+  "updated": "2026-12-04T06:02:58.268Z",
   "source": "https://smlouvy.gov.cz/vyhledavani",
   "method": "official-live-search-daily-overlap",
   "meta": {
     "entities": 40,
     "organizations": 37,
     "companies": 3,
-    "totalContracts": 7565,
-    "knownValueCzk": 5222148391.119999,
+    "totalContracts": 7574,
+    "knownValueCzk": 5223791495.119999,
     "validation": {
       "status": "open-data-complete",
       "p8Control": {
-        "current": 6580
+        "current": 6588
       },
       "note": "Denní kontrola používá živé vyhledávání Registru smluv v okně 5 dní; historický základ se při denním běhu nestahuje."
     }
@@ -55670,10 +55670,10 @@
       "ownershipShare": "",
       "source": "https://www.praha8.cz/Materska-skola-Praha-8-Na-Presypu-4.html",
       "website": "http://www.msnapresypu.cz/",
-      "total": 11,
-      "partners": 10,
-      "knownValueCzk": 1304362,
-      "valuedContracts": 11,
+      "total": 12,
+      "partners": 11,
+      "knownValueCzk": 1366062,
+      "valuedContracts": 12,
       "dateFrom": "2019-08-07",
       "dateTo": "2026-11-19",
       "partnerList": [
@@ -55746,9 +55746,37 @@
           "contracts": 1,
           "knownValueCzk": 62445,
           "valuedContracts": 1
+        },
+        {
+          "name": "Středisko praktického vyučování Vinohrady, s.r.o.",
+          "ico": "25610180",
+          "contracts": 1,
+          "knownValueCzk": 61700,
+          "valuedContracts": 1
         }
       ],
       "contracts": [
+        {
+          "id": "40598978",
+          "idContract": "38193214",
+          "url": "https://smlouvy.gov.cz/smlouva/40598978",
+          "subject": "závazek Poskytovatele zajistit pro Objednatele přípravu a dovoz stravy  v rámci krizového režimu",
+          "published": "2026-12-02",
+          "signed": "2026-11-05",
+          "valueCzk": 61700,
+          "valueVatCzk": 61700,
+          "valueNoVatCzk": null,
+          "counterparties": [
+            {
+              "name": "Středisko praktického vyučování Vinohrady, s.r.o.",
+              "ico": "25610180",
+              "box": "a5e442f"
+            }
+          ],
+          "counterparty": "Středisko praktického vyučování Vinohrady, s.r.o.",
+          "publisher": "Mateřská škola, Praha 8, Na Přesypu 4",
+          "publisherIco": "70919666"
+        },
         {
           "id": "40496758",
           "idContract": "38094646",
@@ -58812,10 +58840,10 @@
       "ownershipShare": "",
       "source": "https://www.praha8.cz/Materska-skola-Praha-8-Siskova-2.html",
       "website": "http://www.mssiskova.cz/",
-      "total": 22,
-      "partners": 14,
-      "knownValueCzk": 4197248.9799999995,
-      "valuedContracts": 22,
+      "total": 23,
+      "partners": 15,
+      "knownValueCzk": 4278248.9799999995,
+      "valuedContracts": 23,
       "dateFrom": "2015-01-22",
       "dateTo": "2026-09-01",
       "partnerList": [
@@ -58904,6 +58932,13 @@
           "valuedContracts": 1
         },
         {
+          "name": "KYOCERA Document Solutions Czech, s.r.o.",
+          "ico": "05324165",
+          "contracts": 1,
+          "knownValueCzk": 81000,
+          "valuedContracts": 1
+        },
+        {
           "name": "Pavel Soukup",
           "ico": "40638987",
           "contracts": 1,
@@ -58919,6 +58954,27 @@
         }
       ],
       "contracts": [
+        {
+          "id": "40597046",
+          "idContract": "38191354",
+          "url": "https://smlouvy.gov.cz/smlouva/40597046",
+          "subject": "Smlouva o užívání zařízení",
+          "published": "2026-12-02",
+          "signed": "2026-09-01",
+          "valueCzk": 81000,
+          "valueVatCzk": null,
+          "valueNoVatCzk": 81000,
+          "counterparties": [
+            {
+              "name": "KYOCERA Document Solutions Czech, s.r.o.",
+              "ico": "05324165",
+              "box": "zrtzztt"
+            }
+          ],
+          "counterparty": "KYOCERA Document Solutions Czech, s.r.o.",
+          "publisher": "Mateřská škola, Praha 8, Šiškova 2",
+          "publisherIco": "70919640"
+        },
         {
           "id": "40140045",
           "idContract": "37751109",
@@ -131606,12 +131662,12 @@
       "ownershipShare": "",
       "source": "https://www.praha8.cz/Zakladni-skola-a-materska-skola-Praha-8-Dolakova-1.html",
       "website": "http://www.zsdolakova.cz/",
-      "total": 150,
-      "partners": 89,
-      "knownValueCzk": 35300747.86,
-      "valuedContracts": 142,
+      "total": 153,
+      "partners": 90,
+      "knownValueCzk": 35930747.86000001,
+      "valuedContracts": 145,
       "dateFrom": "2016-12-05",
-      "dateTo": "2026-10-21",
+      "dateTo": "2026-10-22",
       "partnerList": [
         {
           "name": "Austis stavební s.r.o.",
@@ -131658,9 +131714,9 @@
         {
           "name": "Saryana s.r.o.",
           "ico": "11692146",
-          "contracts": 10,
-          "knownValueCzk": 1112000,
-          "valuedContracts": 10
+          "contracts": 11,
+          "knownValueCzk": 1312000,
+          "valuedContracts": 11
         },
         {
           "name": "PIREXT PRO s.r.o.",
@@ -131670,18 +131726,18 @@
           "valuedContracts": 1
         },
         {
+          "name": "Lenka Červinková, Dis.",
+          "ico": "09580930",
+          "contracts": 10,
+          "knownValueCzk": 1088000,
+          "valuedContracts": 10
+        },
+        {
           "name": "PC Net CZ spol. s r.o.",
           "ico": "25538080",
           "contracts": 2,
           "knownValueCzk": 994981,
           "valuedContracts": 2
-        },
-        {
-          "name": "Lenka Červinková, Dis.",
-          "ico": "09580930",
-          "contracts": 9,
-          "knownValueCzk": 988000,
-          "valuedContracts": 9
         },
         {
           "name": "WW Company, s.r.o.",
@@ -131779,6 +131835,13 @@
           "ico": "03186172",
           "contracts": 1,
           "knownValueCzk": 350000,
+          "valuedContracts": 1
+        },
+        {
+          "name": "H - LEVEL, travel s.r.o.",
+          "ico": "05577527",
+          "contracts": 1,
+          "knownValueCzk": 330000,
           "valuedContracts": 1
         },
         {
@@ -132238,6 +132301,69 @@
         }
       ],
       "contracts": [
+        {
+          "id": "40606194",
+          "idContract": "38200178",
+          "url": "https://smlouvy.gov.cz/smlouva/40606194",
+          "subject": "Smlouva o zajištění pobytu LVK 24.-28.1.2027",
+          "published": "2026-12-03",
+          "signed": "2026-10-22",
+          "valueCzk": 330000,
+          "valueVatCzk": 330000,
+          "valueNoVatCzk": null,
+          "counterparties": [
+            {
+              "name": "H - LEVEL, travel s.r.o.",
+              "ico": "05577527",
+              "box": "fj26rbh"
+            }
+          ],
+          "counterparty": "H - LEVEL, travel s.r.o.",
+          "publisher": "Základní škola a mateřská škola, Praha 8, Dolákova 1",
+          "publisherIco": "60433281"
+        },
+        {
+          "id": "40606158",
+          "idContract": "38200142",
+          "url": "https://smlouvy.gov.cz/smlouva/40606158",
+          "subject": "Smlouva personálním zajištění LVK 24.-28.1.2027",
+          "published": "2026-12-03",
+          "signed": "2026-10-16",
+          "valueCzk": 200000,
+          "valueVatCzk": 200000,
+          "valueNoVatCzk": null,
+          "counterparties": [
+            {
+              "name": "Saryana s.r.o.",
+              "ico": "11692146",
+              "box": "kex9yyz"
+            }
+          ],
+          "counterparty": "Saryana s.r.o.",
+          "publisher": "Základní škola a mateřská škola, Praha 8, Dolákova 1",
+          "publisherIco": "60433281"
+        },
+        {
+          "id": "40606134",
+          "idContract": "38200118",
+          "url": "https://smlouvy.gov.cz/smlouva/40606134",
+          "subject": "Smlouva o přepravě osob LVK 24.-28.1.2027",
+          "published": "2026-12-03",
+          "signed": "2026-10-16",
+          "valueCzk": 100000,
+          "valueVatCzk": 100000,
+          "valueNoVatCzk": null,
+          "counterparties": [
+            {
+              "name": "Lenka Červinková, Dis.",
+              "ico": "09580930",
+              "box": ""
+            }
+          ],
+          "counterparty": "Lenka Červinková, Dis.",
+          "publisher": "Základní škola a mateřská škola, Praha 8, Dolákova 1",
+          "publisherIco": "60433281"
+        },
         {
           "id": "40177605",
           "idContract": "37787505",
@@ -148077,19 +148203,19 @@
       "ownershipShare": "",
       "source": "https://www.praha8.cz/Zakladni-skola-Bohumila-Hrabala-Praha-8-Zenklova-52.html",
       "website": "http://www.zs-bhrabala.cz/",
-      "total": 388,
-      "partners": 139,
-      "knownValueCzk": 53913866.18000001,
-      "valuedContracts": 278,
+      "total": 390,
+      "partners": 140,
+      "knownValueCzk": 54222810.18000001,
+      "valuedContracts": 280,
       "dateFrom": "2014-10-02",
-      "dateTo": "2026-11-11",
+      "dateTo": "2026-12-02",
       "partnerList": [
         {
           "name": "AVA - agentura volnočasových aktivit pro děti a mládež, s.r.o.",
           "ico": "08552681",
-          "contracts": 33,
-          "knownValueCzk": 7484186,
-          "valuedContracts": 32
+          "contracts": 34,
+          "knownValueCzk": 7730186,
+          "valuedContracts": 33
         },
         {
           "name": "Af Office, s.r.o.",
@@ -148785,6 +148911,13 @@
           "valuedContracts": 1
         },
         {
+          "name": "Bohemia Bus s.r.o.",
+          "ico": "21094993",
+          "contracts": 1,
+          "knownValueCzk": 62944,
+          "valuedContracts": 1
+        },
+        {
           "name": "PPMaJi Corp s.r.o.",
           "ico": "09339914",
           "contracts": 1,
@@ -149059,6 +149192,48 @@
         }
       ],
       "contracts": [
+        {
+          "id": "40585958",
+          "idContract": "38180726",
+          "url": "https://smlouvy.gov.cz/smlouva/40585958",
+          "subject": "přeprava osob",
+          "published": "2026-12-02",
+          "signed": "2026-12-01",
+          "valueCzk": 62944,
+          "valueVatCzk": 62944,
+          "valueNoVatCzk": null,
+          "counterparties": [
+            {
+              "name": "Bohemia Bus s.r.o.",
+              "ico": "21094993",
+              "box": "iad2utr"
+            }
+          ],
+          "counterparty": "Bohemia Bus s.r.o.",
+          "publisher": "Základní škola Bohumila Hrabala, Praha 8, Zenklova 52",
+          "publisherIco": "63113961"
+        },
+        {
+          "id": "40589358",
+          "idContract": "38183962",
+          "url": "https://smlouvy.gov.cz/smlouva/40589358",
+          "subject": "Zajištění školy v přírodě s plaveckým kurzem",
+          "published": "2026-12-02",
+          "signed": "2026-12-02",
+          "valueCzk": 246000,
+          "valueVatCzk": 246000,
+          "valueNoVatCzk": null,
+          "counterparties": [
+            {
+              "name": "AVA - agentura volnočasových aktivit pro děti a mládež, s.r.o.",
+              "ico": "08552681",
+              "box": "t6beuyq"
+            }
+          ],
+          "counterparty": "AVA - agentura volnočasových aktivit pro děti a mládež, s.r.o.",
+          "publisher": "Základní škola Bohumila Hrabala, Praha 8, Zenklova 52",
+          "publisherIco": "63113961"
+        },
         {
           "id": "40353297",
           "idContract": "37955869",
@@ -158289,12 +158464,12 @@
       "ownershipShare": "",
       "source": "https://www.praha8.cz/Zakladni-skola-Mazurska-Praha-8-Svidnicka-1a.html",
       "website": "http://www.mazurska.cz/",
-      "total": 162,
+      "total": 163,
       "partners": 75,
-      "knownValueCzk": 32898934.900000002,
-      "valuedContracts": 140,
+      "knownValueCzk": 33173394.900000002,
+      "valuedContracts": 141,
       "dateFrom": "0006-01-21",
-      "dateTo": "2026-07-21",
+      "dateTo": "2026-11-29",
       "partnerList": [
         {
           "name": "AVK STAV s.r.o.",
@@ -158402,6 +158577,13 @@
           "valuedContracts": 2
         },
         {
+          "name": "CIVA TRANS s.r.o.",
+          "ico": "28115872",
+          "contracts": 3,
+          "knownValueCzk": 711503,
+          "valuedContracts": 3
+        },
+        {
           "name": "VDC kancelářská technika s.r.o.",
           "ico": "25607201",
           "contracts": 2,
@@ -158434,13 +158616,6 @@
           "ico": "07637039",
           "contracts": 2,
           "knownValueCzk": 443550,
-          "valuedContracts": 2
-        },
-        {
-          "name": "CIVA TRANS s.r.o.",
-          "ico": "28115872",
-          "contracts": 2,
-          "knownValueCzk": 437043,
           "valuedContracts": 2
         },
         {
@@ -158823,6 +158998,27 @@
         }
       ],
       "contracts": [
+        {
+          "id": "40623034",
+          "idContract": "38216266",
+          "url": "https://smlouvy.gov.cz/smlouva/40623034",
+          "subject": "Smlouva o zajištění autobusové přepravy",
+          "published": "2026-12-03",
+          "signed": "2026-11-29",
+          "valueCzk": 274460,
+          "valueVatCzk": 274460,
+          "valueNoVatCzk": null,
+          "counterparties": [
+            {
+              "name": "CIVA TRANS s.r.o.",
+              "ico": "28115872",
+              "box": "88hi2eq"
+            }
+          ],
+          "counterparty": "CIVA TRANS s.r.o.",
+          "publisher": "Základní škola Mazurská, Praha 8, Svídnická 1a",
+          "publisherIco": "60433329"
+        },
         {
           "entityIco": "60433329",
           "entityName": "Základní škola Mazurská, Praha 8, Svídnická 1a",
@@ -192888,12 +193084,12 @@
       "ownershipShare": "",
       "source": "https://www.praha8.cz/Zakladni-skola-Praha-8-Zernosecka-3.html",
       "website": "http://www.zernosecka.cz/",
-      "total": 266,
-      "partners": 104,
-      "knownValueCzk": 53187396.82,
-      "valuedContracts": 224,
+      "total": 267,
+      "partners": 105,
+      "knownValueCzk": 53474396.82,
+      "valuedContracts": 225,
       "dateFrom": "2016-08-04",
-      "dateTo": "2026-11-14",
+      "dateTo": "2026-12-03",
       "partnerList": [
         {
           "name": "FIRMA s.r.o.",
@@ -193146,6 +193342,13 @@
           "contracts": 5,
           "knownValueCzk": 336390,
           "valuedContracts": 3
+        },
+        {
+          "name": "Ladislav Moravec - podnikající fyzická osoba",
+          "ico": "62478991",
+          "contracts": 1,
+          "knownValueCzk": 287000,
+          "valuedContracts": 1
         },
         {
           "name": "LIGNUM H&J s.r.o.",
@@ -193625,6 +193828,27 @@
         }
       ],
       "contracts": [
+        {
+          "id": "40620930",
+          "idContract": "38214286",
+          "url": "https://smlouvy.gov.cz/smlouva/40620930",
+          "subject": "škola v přírodě",
+          "published": "2026-12-03",
+          "signed": "2026-12-03",
+          "valueCzk": 287000,
+          "valueVatCzk": 287000,
+          "valueNoVatCzk": null,
+          "counterparties": [
+            {
+              "name": "Ladislav Moravec - podnikající fyzická osoba",
+              "ico": "62478991",
+              "box": "wrdvszf"
+            }
+          ],
+          "counterparty": "Ladislav Moravec - podnikající fyzická osoba",
+          "publisher": "Základní škola, Praha 8, Žernosecká 3",
+          "publisherIco": "60433272"
+        },
         {
           "id": "40390521",
           "idContract": "37992117",
