@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "updated": "2026-12-04T06:02:58.268Z",
+  "updated": "2026-12-05T14:27:29.753Z",
   "source": "https://smlouvy.gov.cz/vyhledavani",
   "method": "official-live-search-daily-overlap",
   "meta": {
     "entities": 40,
     "organizations": 37,
     "companies": 3,
-    "totalContracts": 7574,
-    "knownValueCzk": 5223791495.119999,
+    "totalContracts": 7576,
+    "knownValueCzk": 5224071495.119999,
     "validation": {
       "status": "open-data-complete",
       "p8Control": {
-        "current": 6588
+        "current": 6589
       },
       "note": "Denní kontrola používá živé vyhledávání Registru smluv v okně 5 dní; historický základ se při denním běhu nestahuje."
     }
@@ -131662,12 +131662,12 @@
       "ownershipShare": "",
       "source": "https://www.praha8.cz/Zakladni-skola-a-materska-skola-Praha-8-Dolakova-1.html",
       "website": "http://www.zsdolakova.cz/",
-      "total": 153,
-      "partners": 90,
-      "knownValueCzk": 35930747.86000001,
-      "valuedContracts": 145,
+      "total": 154,
+      "partners": 91,
+      "knownValueCzk": 36010747.86000001,
+      "valuedContracts": 146,
       "dateFrom": "2016-12-05",
-      "dateTo": "2026-10-22",
+      "dateTo": "2026-11-16",
       "partnerList": [
         {
           "name": "Austis stavební s.r.o.",
@@ -132209,6 +132209,13 @@
           "valuedContracts": 1
         },
         {
+          "name": "Pokorný-Sítě s.r.o.",
+          "ico": "26029880",
+          "contracts": 1,
+          "knownValueCzk": 80000,
+          "valuedContracts": 1
+        },
+        {
           "name": "Klub českých turistů Jiskra Nový Bydžov, z. s.",
           "ico": "15063461",
           "contracts": 1,
@@ -132301,6 +132308,27 @@
         }
       ],
       "contracts": [
+        {
+          "id": "40639706",
+          "idContract": "38232298",
+          "url": "https://smlouvy.gov.cz/smlouva/40639706",
+          "subject": "Objednávka sítí do tělocvičen ZŠ",
+          "published": "2026-12-04",
+          "signed": "2026-11-16",
+          "valueCzk": 80000,
+          "valueVatCzk": 80000,
+          "valueNoVatCzk": null,
+          "counterparties": [
+            {
+              "name": "Pokorný-Sítě s.r.o.",
+              "ico": "26029880",
+              "box": "kmrtwq8"
+            }
+          ],
+          "counterparty": "Pokorný-Sítě s.r.o.",
+          "publisher": "Základní škola a mateřská škola, Praha 8, Dolákova 1",
+          "publisherIco": "60433281"
+        },
         {
           "id": "40606194",
           "idContract": "38200178",
@@ -135930,12 +135958,12 @@
       "ownershipShare": "",
       "source": "https://www.praha8.cz/Zakladni-skola-a-materska-skola-Praha-8-Lyckovo-namesti-6.html",
       "website": "http://www.smysluplnaskola.cz/",
-      "total": 343,
+      "total": 344,
       "partners": 168,
-      "knownValueCzk": 48235012.32999999,
-      "valuedContracts": 139,
+      "knownValueCzk": 48435012.32999999,
+      "valuedContracts": 140,
       "dateFrom": "2016-12-09",
-      "dateTo": "2026-11-20",
+      "dateTo": "2026-11-25",
       "partnerList": [
         {
           "name": "FIRMA s.r.o.",
@@ -136090,6 +136118,13 @@
           "contracts": 1,
           "knownValueCzk": 289100,
           "valuedContracts": 1
+        },
+        {
+          "name": "Rodiče Smysluplné školy z.s.",
+          "ico": "22849602",
+          "contracts": 2,
+          "knownValueCzk": 282826,
+          "valuedContracts": 2
         },
         {
           "name": "Petr Sadílek",
@@ -136334,13 +136369,6 @@
           "ico": "65701593",
           "contracts": 1,
           "knownValueCzk": 83160,
-          "valuedContracts": 1
-        },
-        {
-          "name": "Rodiče Smysluplné školy z.s.",
-          "ico": "22849602",
-          "contracts": 1,
-          "knownValueCzk": 82826,
           "valuedContracts": 1
         },
         {
@@ -137115,6 +137143,27 @@
         }
       ],
       "contracts": [
+        {
+          "id": "40627958",
+          "idContract": "38220994",
+          "url": "https://smlouvy.gov.cz/smlouva/40627958",
+          "subject": "Darovací smlouva - cvičná kuchyňka",
+          "published": "2026-12-04",
+          "signed": "2026-11-25",
+          "valueCzk": 200000,
+          "valueVatCzk": 200000,
+          "valueNoVatCzk": null,
+          "counterparties": [
+            {
+              "name": "Rodiče Smysluplné školy z.s.",
+              "ico": "22849602",
+              "box": "cy8daxc"
+            }
+          ],
+          "counterparty": "Rodiče Smysluplné školy z.s.",
+          "publisher": "Základní škola a mateřská škola, Praha 8, Lyčkovo náměstí 6",
+          "publisherIco": "60433230"
+        },
         {
           "id": "40492326",
           "idContract": "38090354",

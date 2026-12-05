@@ -1,6 +1,27 @@
 {
   "contracts": [
     {
+      "id": "40633002",
+      "idContract": "38225870",
+      "url": "https://smlouvy.gov.cz/smlouva/40633002",
+      "subject": "Smlouva o organizačním zajištění a pořádání vánočních trhů, p. Koukolíček",
+      "published": "2026-12-04",
+      "signed": "2026-11-27",
+      "valueCzk": 15000,
+      "valueVatCzk": 15000,
+      "valueNoVatCzk": 15000,
+      "counterparties": [
+        {
+          "name": "FK Trhy.cz s.r.o.",
+          "ico": "11890240",
+          "box": "vu3j6hv"
+        }
+      ],
+      "counterparty": "FK Trhy.cz s.r.o.",
+      "publisher": "Městská část Praha 8",
+      "publisherIco": "00063797"
+    },
+    {
       "id": "40611906",
       "idContract": "38205678",
       "url": "https://smlouvy.gov.cz/smlouva/40611906",
@@ -144413,6 +144434,13 @@
       "valuedContracts": 1
     },
     {
+      "name": "FK Trhy.cz s.r.o.",
+      "ico": "11890240",
+      "contracts": 6,
+      "knownValueCzk": 358950,
+      "valuedContracts": 6
+    },
+    {
       "name": "PRO CEDOP s.r.o.",
       "ico": "27174069",
       "contracts": 2,
@@ -144585,13 +144613,6 @@
       "ico": "63836874",
       "contracts": 5,
       "knownValueCzk": 344000,
-      "valuedContracts": 5
-    },
-    {
-      "name": "FK Trhy.cz s.r.o.",
-      "ico": "11890240",
-      "contracts": 5,
-      "knownValueCzk": 343950,
       "valuedContracts": 5
     },
     {
@@ -150070,17 +150091,17 @@
     }
   ],
   "meta": {
-    "total": 6588,
+    "total": 6589,
     "complete": true,
     "historyComplete": true,
     "scope": "full-history",
     "dateFrom": "2007-05-09",
     "dateTo": "2026-12-31",
     "dateLabel": "celá historie Registru smluv",
-    "knownValueCzk": 6906710944.529996,
-    "valuedContracts": 5823,
+    "knownValueCzk": 6906725944.529996,
+    "valuedContracts": 5824,
     "partners": 1692,
-    "updated": "2026-12-04T06:02:58.268Z",
+    "updated": "2026-12-05T14:27:29.753Z",
     "source": "https://data.smlouvy.gov.cz/index.xml",
     "method": "official-live-search-daily-overlap",
     "dumps": 124,
