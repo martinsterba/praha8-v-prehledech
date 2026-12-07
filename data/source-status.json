@@ -2,43 +2,43 @@
   "people": {
     "status": "data načtena",
     "count": 45,
-    "updated": "2026-11-30T17:24:23.148Z",
+    "updated": "2026-12-07T17:32:20.830Z",
     "mode": "aktualizováno"
   },
   "hmpFunctions": {
     "status": "data načtena",
     "count": 7,
-    "updated": "2026-11-30T17:26:14.820Z",
+    "updated": "2026-12-07T17:34:17.788Z",
     "mode": "aktualizováno"
   },
   "hmpCompanies": {
     "status": "data načtena",
     "count": 4,
-    "updated": "2026-11-30T17:26:14.820Z",
+    "updated": "2026-12-07T17:34:17.788Z",
     "mode": "aktualizováno"
   },
   "nationalRoles": {
     "status": "data načtena",
     "count": 1,
-    "updated": "2026-11-30T17:24:23.148Z",
+    "updated": "2026-12-07T17:32:20.830Z",
     "mode": "aktualizováno"
   },
   "p8Companies": {
     "status": "data načtena",
     "count": 4,
-    "updated": "2026-11-30T17:25:43.689Z",
+    "updated": "2026-12-07T17:33:40.263Z",
     "mode": "aktualizováno"
   },
   "organizations": {
     "status": "data načtena",
     "count": 41,
-    "updated": "2026-11-30T17:25:43.689Z",
+    "updated": "2026-12-07T17:33:40.263Z",
     "mode": "aktualizováno"
   },
   "schoolOpenData": {
     "status": "data načtena",
     "count": 2,
-    "updated": "2026-11-30T17:25:43.689Z",
+    "updated": "2026-12-07T17:33:40.263Z",
     "mode": "aktualizováno"
   },
   "budgetOpenData": {
@@ -56,7 +56,7 @@
   "bodies": {
     "status": "data načtena",
     "count": 20,
-    "updated": "2026-11-30T17:24:33.343Z",
+    "updated": "2026-12-07T17:32:29.718Z",
     "mode": "aktualizováno",
     "commissions": 17,
     "committees": 3,
@@ -118,7 +118,7 @@
   "grants": {
     "status": "data načtena",
     "count": 2504,
-    "updated": "2026-11-30T17:30:51.930319+00:00",
+    "updated": "2026-12-07T17:38:44.826497+00:00",
     "mode": "aktualizováno"
   }
 }
