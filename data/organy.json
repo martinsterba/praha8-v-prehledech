@@ -20,6 +20,10 @@
       {
         "name": "Mgr. Adam Gregor",
         "club": "ANO"
+      },
+      {
+        "name": "Ing. Ondřej Buršík, MPA",
+        "club": "8žije, Praha sobě a Zelení"
       }
     ],
     "citizens": [
@@ -33,6 +37,10 @@
       },
       {
         "name": "Vojtěch Bican",
+        "club": ""
+      },
+      {
+        "name": "Mgr. Jakub Jiran, MBA",
         "club": ""
       }
     ],
@@ -69,7 +77,12 @@
         "club": "ANO"
       }
     ],
-    "citizens": [],
+    "citizens": [
+      {
+        "name": "Markéta Nováková",
+        "club": ""
+      }
+    ],
     "secretary": "Bc. Simona Hejná"
   },
   {
@@ -87,6 +100,14 @@
         "club": "STAN + TOP 09 - Společně pro Prahu 8"
       },
       {
+        "name": "Mgr. Martin Štěrba",
+        "club": "Piráti"
+      },
+      {
+        "name": "Michal Trník, M.A.",
+        "club": "8žije, Praha sobě a Zelení"
+      },
+      {
         "name": "Mgr. Tomáš Pavlů",
         "club": "ODS s podporou KDU-ČSL"
       },
@@ -102,6 +123,10 @@
     "citizens": [
       {
         "name": "Adam Růžička",
+        "club": ""
+      },
+      {
+        "name": "Ondřej Vaňha",
         "club": ""
       }
     ],
@@ -142,6 +167,14 @@
       {
         "name": "prof. Ing. Bohumír Garlík. CSc., DBA",
         "club": ""
+      },
+      {
+        "name": "Mgr. Jan Kolátor",
+        "club": ""
+      },
+      {
+        "name": "Mgr. Jan Šimbera, Ph.D.",
+        "club": ""
       }
     ],
     "secretary": "Bc. Simona Hejná"
@@ -161,6 +194,14 @@
         "club": "ODS s podporou KDU-ČSL"
       },
       {
+        "name": "Bc. Miroslav Telecký",
+        "club": "STAN + TOP 09 - Společně pro Prahu 8"
+      },
+      {
+        "name": "MgA. Matěj Strnad",
+        "club": ""
+      },
+      {
         "name": "Mgr. Aneta Ženíšková",
         "club": "ODS s podporou KDU-ČSL"
       },
@@ -175,7 +216,7 @@
     ],
     "citizens": [
       {
-        "name": "Kateřina Stránská",
+        "name": "Bc. Kateřina Stránská",
         "club": ""
       },
       {
@@ -198,11 +239,19 @@
       {
         "name": "Ondřej Gros",
         "club": "ODS s podporou KDU-ČSL"
+      },
+      {
+        "name": "Ilona Tůmová, DiS.",
+        "club": "8žije, Praha sobě a Zelení"
       }
     ],
     "citizens": [
       {
         "name": "Bc. Kamila Bartoňová",
+        "club": ""
+      },
+      {
+        "name": "Mgr. Ivo Slávka",
         "club": ""
       },
       {
@@ -231,6 +280,10 @@
         "club": "STAN + TOP 09 - Společně pro Prahu 8"
       },
       {
+        "name": "Václav Stránský",
+        "club": "8žije, Praha sobě a Zelení"
+      },
+      {
         "name": "Radomír Nepil",
         "club": "ANO"
       },
@@ -241,15 +294,23 @@
       {
         "name": "Ing. Tomáš Slabihoudek",
         "club": "STAN + TOP 09 - Společně pro Prahu 8"
-      },
-      {
-        "name": "Mgr. Aneta Ženíšková",
-        "club": "ODS s podporou KDU-ČSL"
       }
     ],
     "citizens": [
       {
         "name": "Marie Andel",
+        "club": ""
+      },
+      {
+        "name": "Michal Novák, MBA",
+        "club": ""
+      },
+      {
+        "name": "Jan Červenka",
+        "club": ""
+      },
+      {
+        "name": "Ing. Jan Prosa",
         "club": ""
       }
     ],
@@ -270,8 +331,20 @@
         "club": "ODS s podporou KDU-ČSL"
       },
       {
+        "name": "Bc. David Straka",
+        "club": "ODS s podporou KDU-ČSL"
+      },
+      {
         "name": "Bc. Jitka Márová, DiS.",
         "club": "ODS s podporou KDU-ČSL"
+      },
+      {
+        "name": "Jan Horn",
+        "club": "Patrioti"
+      },
+      {
+        "name": "MUDr. Jana Pavlíčková, Ph.D.",
+        "club": ""
       },
       {
         "name": "Mgr. Tomáš Tatranský",
@@ -282,7 +355,12 @@
         "club": "ODS s podporou KDU-ČSL"
       }
     ],
-    "citizens": [],
+    "citizens": [
+      {
+        "name": "Adam Sedlařík",
+        "club": ""
+      }
+    ],
     "secretary": "Mgr. Zuzana Demlová"
   },
   {
@@ -302,6 +380,14 @@
       {
         "name": "Jiří Vítek",
         "club": "Patrioti"
+      },
+      {
+        "name": "MgA. Karolína Gattermayerová",
+        "club": ""
+      },
+      {
+        "name": "PhDr. Barbora Musilová",
+        "club": "8žije, Praha sobě a Zelení"
       }
     ],
     "citizens": [
@@ -311,6 +397,10 @@
       },
       {
         "name": "Adam Růžička",
+        "club": ""
+      },
+      {
+        "name": "Mgr. Martin Cibulka, DiS.",
         "club": ""
       }
     ],
@@ -335,6 +425,10 @@
         "club": "STAN + TOP 09 - Společně pro Prahu 8"
       },
       {
+        "name": "Mgr. Vladimíra Ludková",
+        "club": "ODS s podporou KDU-ČSL"
+      },
+      {
         "name": "Mgr. Adam Gregor",
         "club": "ANO"
       }
@@ -342,6 +436,14 @@
     "citizens": [
       {
         "name": "Martina Křížková",
+        "club": ""
+      },
+      {
+        "name": "Petr Bísek",
+        "club": ""
+      },
+      {
+        "name": "RNDr. Miroslav Frost, Ph.D.",
         "club": ""
       }
     ],
@@ -376,15 +478,19 @@
       {
         "name": "Mgr. Andrea Vildová",
         "club": "Piráti"
+      },
+      {
+        "name": "RNDr. Dana Blahunková",
+        "club": "8žije, Praha sobě a Zelení"
       }
     ],
     "citizens": [
       {
-        "name": "Kateřina Pechová",
+        "name": "Bc. Kateřina Pechová, DiS.",
         "club": ""
       },
       {
-        "name": "Markéta Švanfrlíková",
+        "name": "Bc. Markéta Švandrlíková",
         "club": ""
       }
     ],
@@ -399,8 +505,30 @@
       "name": "MgA. Karolína Gattermayerová",
       "club": ""
     },
-    "members": [],
-    "citizens": [],
+    "members": [
+      {
+        "name": "Bc. Michal Švarc",
+        "club": "Patrioti"
+      }
+    ],
+    "citizens": [
+      {
+        "name": "Vojtěch Bican",
+        "club": ""
+      },
+      {
+        "name": "Barbora Vlášková",
+        "club": ""
+      },
+      {
+        "name": "Tereza Hromádková, Ph.D.",
+        "club": ""
+      },
+      {
+        "name": "Mgr. Mária Stočesová",
+        "club": ""
+      }
+    ],
     "secretary": ""
   },
   {
@@ -418,6 +546,10 @@
         "club": "STAN + TOP 09 - Společně pro Prahu 8"
       },
       {
+        "name": "Ing. arch. Tomáš Musil",
+        "club": ""
+      },
+      {
         "name": "Ing. Martin Jedlička",
         "club": "STAN + TOP 09 - Společně pro Prahu 8"
       },
@@ -432,7 +564,11 @@
         "club": ""
       },
       {
-        "name": "prof. Ing. Bohumír garlík, CSc., BDA",
+        "name": "prof. Ing. Bohumír Garlík, CSc., BDA",
+        "club": ""
+      },
+      {
+        "name": "Karel Ptáček, DiS., MBA",
         "club": ""
       }
     ],
@@ -457,12 +593,16 @@
         "club": "ODS s podporou KDU-ČSL"
       },
       {
+        "name": "MgA. Matouš Bičák",
+        "club": ""
+      },
+      {
         "name": "Mgr. Tomáš Pavlů",
         "club": "ODS s podporou KDU-ČSL"
       },
       {
-        "name": "Mgr. et Mgr. Jana Solomonové",
-        "club": ""
+        "name": "Mgr. et Mgr. Jana Solomonová",
+        "club": "ANO"
       },
       {
         "name": "Mgr. Michal Janovský",
@@ -471,7 +611,11 @@
     ],
     "citizens": [
       {
-        "name": "Kateřina Stránská",
+        "name": "Bc. Kateřina Stránská",
+        "club": ""
+      },
+      {
+        "name": "Mgr. Tomáš Mařík",
         "club": ""
       }
     ],
@@ -496,6 +640,14 @@
         "club": "STAN + TOP 09 - Společně pro Prahu 8"
       },
       {
+        "name": "Radomír Nepil",
+        "club": "ANO"
+      },
+      {
+        "name": "Ing. arch. Tomáš Musil",
+        "club": ""
+      },
+      {
         "name": "Jan Horn",
         "club": "Patrioti"
       }
@@ -506,7 +658,11 @@
         "club": ""
       },
       {
-        "name": "Markéta Švandrlíková",
+        "name": "Bc. Markéta Švandrlíková",
+        "club": ""
+      },
+      {
+        "name": "Ondřej Zemánek",
         "club": ""
       }
     ],
@@ -541,7 +697,15 @@
     ],
     "citizens": [
       {
-        "name": "Iveta Voborníková",
+        "name": "Iveta Voborníková, DiS.",
+        "club": ""
+      },
+      {
+        "name": "Ing. Ladislav Palán, Ph.D.",
+        "club": ""
+      },
+      {
+        "name": "Aneta Parsonsová, Ph.D.",
         "club": ""
       }
     ],
@@ -566,6 +730,10 @@
         "club": "ODS s podporou KDU-ČSL"
       },
       {
+        "name": "Mgr. et Mgr. Tomáš Němeček",
+        "club": "8žije, Praha sobě a Zelení"
+      },
+      {
         "name": "Ondřej Gros",
         "club": "ODS s podporou KDU-ČSL"
       },
@@ -582,7 +750,12 @@
         "club": "Patrioti"
       }
     ],
-    "citizens": [],
+    "citizens": [
+      {
+        "name": "Mgr. Romana Susová",
+        "club": ""
+      }
+    ],
     "secretary": "Mgr. Vladimír Slabý"
   },
   {
@@ -673,7 +846,7 @@
     ],
     "citizens": [
       {
-        "name": "Mgr, Jakub Jiran",
+        "name": "Mgr. Jakub Jiran",
         "club": ""
       }
     ],
@@ -720,7 +893,7 @@
     ],
     "citizens": [
       {
-        "name": "Jan Borovička",
+        "name": "Ing. Jan Borovička",
         "club": ""
       }
     ],

@@ -39,7 +39,7 @@
     "email": "ondrej.bursik@praha8.cz",
     "phone": "",
     "url": "https://www.praha8.cz/appo/card/74/Bursik-Ondrej.html",
-    "isClubChair": false,
+    "isClubChair": true,
     "magistrateRoles": [],
     "hmpCompanyRoles": [],
     "otherRoles": []
@@ -254,7 +254,7 @@
     "email": "martin.jedlicka@praha8.cz",
     "phone": "",
     "url": "https://www.praha8.cz/appo/card/74/Jedlicka-Martin.html",
-    "isClubChair": false,
+    "isClubChair": true,
     "magistrateRoles": [
       {
         "role": "člen",
@@ -531,7 +531,7 @@
     "email": "josef.slobodnik@praha8.cz",
     "phone": "",
     "url": "https://www.praha8.cz/appo/card/74/Slobodnik-Josef.html",
-    "isClubChair": false,
+    "isClubChair": true,
     "magistrateRoles": [],
     "hmpCompanyRoles": [],
     "otherRoles": []
@@ -601,7 +601,7 @@
     "email": "martin.sterba@praha8.cz",
     "phone": "",
     "url": "https://www.praha8.cz/appo/card/74/Sterba-Martin.html",
-    "isClubChair": false,
+    "isClubChair": true,
     "magistrateRoles": [],
     "hmpCompanyRoles": [],
     "otherRoles": []
@@ -705,7 +705,7 @@
     "email": "jiri.vitek@praha8.cz",
     "phone": "",
     "url": "https://www.praha8.cz/appo/card/74/Vitek-Jiri.html",
-    "isClubChair": false,
+    "isClubChair": true,
     "magistrateRoles": [],
     "hmpCompanyRoles": [],
     "otherRoles": []
