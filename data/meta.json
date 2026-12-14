@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "mode": "synced",
-  "resolutions": 16144,
-  "resolutionsRada": 14855,
+  "resolutions": 16174,
+  "resolutionsRada": 14885,
   "resolutionsZastupitelstvo": 1289,
   "tasks": 0,
   "people": 45,
@@ -10,9 +10,9 @@
   "organizationsWithIco": 41,
   "bodies": 20,
   "info106": 1825,
-  "noticeBoard": 83,
+  "noticeBoard": 85,
   "contracts": 6589,
   "contractsValidation": "open-data-complete",
-  "detailRemaining": 16144,
+  "detailRemaining": 16174,
   "note": "Výchozí synchronizace načítá ostré sady: Praha 8 (zastupitelstvo, komise a výbory), HMP (zastupitelstvo/výbory/komise a firmy), Parlament ČR, organizace a firmy Prahy 8, volby a Registr smluv. Ostatní zdroje se spouštějí samostatně."
 }
