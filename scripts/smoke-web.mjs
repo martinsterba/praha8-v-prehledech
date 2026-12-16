@@ -75,6 +75,27 @@ try{
   const expected=[b.chair,...(b.members||[])].filter(Boolean);
   assert.deepEqual(card.members.map(m=>m.club),expected.map(m=>m.club||''),'Nesouhlasí kluby na kartě orgánu '+b.name);
  }
+ const engagement=JSON.parse(await readFile(resolve(root,'data/angazma-obcanu.json'),'utf8'));
+ const exact=s=>String(s||'').normalize('NFC').replace(/\s+/g,' ').trim();
+ const citizenCards=await page.$$eval('.body-card',cards=>cards.map(c=>({name:c.querySelector('h3')?.textContent||'',rows:[...c.querySelectorAll('.citizen-members li')].map(r=>({label:r.querySelector('.citizen-engagement')?.textContent||'',url:r.querySelector('.citizen-engagement')?.href||''}))})));
+ let annotated=0;
+ for(const e of engagement){
+  assert.equal(e.kind,'candidacy');
+  assert.ok(Number.isInteger(e.year)&&e.year>=1990);
+  assert.equal(new URL(e.source).origin,'https://volby.gov.cz');
+ }
+ for(const b of bodies){
+  const card=citizenCards.find(c=>c.name===b.name.replace(/\s+MČ Praha 8$/i,''));
+  assert.ok(card,'Chybí karta orgánu '+b.name);
+  assert.equal(card.rows.length,(b.citizens||[]).length);
+  for(const [i,p] of (b.citizens||[]).entries()){
+   const matches=engagement.filter(e=>e.memberships.some(m=>exact(m.name)===exact(p.name)&&exact(m.body)===exact(b.name)));
+   const e=matches.length===1&&!p.club?matches[0]:null;
+   assert.equal(card.rows[i].label,e?'Kandidatura '+e.year+' · '+e.list:'','Nesouhlasí kandidatura '+p.name+' / '+b.name);
+   if(e){assert.equal(card.rows[i].url,new URL(e.source).href);annotated++}
+  }
+ }
+ console.log('OK: '+annotated+' zobrazených doložených kandidatur; ostatní členové bez označení.');
  console.log('OK: všech '+people.length+' karet zastupitelů a '+bodies.length+' orgánů, členství a klubová příslušnost.');
  const csp=await page.evaluate(()=>window.__cspViolations.filter(x=>x.directive.startsWith('script-src')&&x.blocked==='inline'));
  assert.deepEqual(csp,[],'CSP zablokovala interní inline skript');
