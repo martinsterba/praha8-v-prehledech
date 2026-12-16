@@ -1,0 +1,488 @@
+[
+  {
+    "name": "Parsonsová Aneta Ph.D.",
+    "year": 2026,
+    "kind": "candidacy",
+    "list": "8žije, Praha sobě a Zelení",
+    "source": "https://volby.gov.cz/app/kv2026/cs/20261009/name-lists/%21_0__1100_1100_500208__1",
+    "number": 14,
+    "verifiedAt": "2026-12-16",
+    "memberships": [
+      {
+        "name": "Aneta Parsonsová, Ph.D.",
+        "body": "Komise pro životní prostředí"
+      }
+    ]
+  },
+  {
+    "name": "Stočesová Mária Mgr.",
+    "year": 2026,
+    "kind": "candidacy",
+    "list": "8žije, Praha sobě a Zelení",
+    "source": "https://volby.gov.cz/app/kv2026/cs/20261009/name-lists/%21_0__1100_1100_500208__1",
+    "number": 15,
+    "verifiedAt": "2026-12-16",
+    "memberships": [
+      {
+        "name": "Mgr. Mária Stočesová",
+        "body": "Komise pro umění ve veřejném prostoru"
+      }
+    ]
+  },
+  {
+    "name": "Šimbera Jan Mgr. Ph.D.",
+    "year": 2026,
+    "kind": "candidacy",
+    "list": "8žije, Praha sobě a Zelení",
+    "source": "https://volby.gov.cz/app/kv2026/cs/20261009/name-lists/%21_0__1100_1100_500208__1",
+    "number": 16,
+    "verifiedAt": "2026-12-16",
+    "memberships": [
+      {
+        "name": "Mgr. Jan Šimbera, Ph.D.",
+        "body": "Komise pro informatiku"
+      }
+    ]
+  },
+  {
+    "name": "Frost Miroslav RNDr. Ph.D.",
+    "year": 2026,
+    "kind": "candidacy",
+    "list": "8žije, Praha sobě a Zelení",
+    "source": "https://volby.gov.cz/app/kv2026/cs/20261009/name-lists/%21_0__1100_1100_500208__1",
+    "number": 18,
+    "verifiedAt": "2026-12-16",
+    "memberships": [
+      {
+        "name": "RNDr. Miroslav Frost, Ph.D.",
+        "body": "Komise pro sportovní granty, podporu mládeže a volnočasových aktivit"
+      }
+    ]
+  },
+  {
+    "name": "Vítková Karolína Mgr. LL.M.",
+    "year": 2026,
+    "kind": "candidacy",
+    "list": "Patrioti",
+    "source": "https://volby.gov.cz/app/kv2026/cs/20261009/name-lists/%21_0__1100_1100_500208__3",
+    "number": 5,
+    "verifiedAt": "2026-12-16",
+    "memberships": [
+      {
+        "name": "Mgr. Karolína Vítková, LL.M.",
+        "body": "Komise pro bezpečnost"
+      }
+    ]
+  },
+  {
+    "name": "Koštová Petra Mgr.",
+    "year": 2026,
+    "kind": "candidacy",
+    "list": "Patrioti",
+    "source": "https://volby.gov.cz/app/kv2026/cs/20261009/name-lists/%21_0__1100_1100_500208__3",
+    "number": 6,
+    "verifiedAt": "2026-12-16",
+    "memberships": [
+      {
+        "name": "Patra Koštová",
+        "body": "Komise pro obecní byty"
+      },
+      {
+        "name": "Petra Koštová",
+        "body": "Komise pro obecní byty"
+      }
+    ]
+  },
+  {
+    "name": "Andel Marie",
+    "year": 2026,
+    "kind": "candidacy",
+    "list": "Patrioti",
+    "source": "https://volby.gov.cz/app/kv2026/cs/20261009/name-lists/%21_0__1100_1100_500208__3",
+    "number": 8,
+    "verifiedAt": "2026-12-16",
+    "memberships": [
+      {
+        "name": "Marie Andel",
+        "body": "Komise pro obecní majetek"
+      }
+    ]
+  },
+  {
+    "name": "Cibulka Martin Mgr. DiS.",
+    "year": 2026,
+    "kind": "candidacy",
+    "list": "ODS s podporou KDU-ČSL",
+    "source": "https://volby.gov.cz/app/kv2026/cs/20261009/name-lists/%21_0__1100_1100_500208__4",
+    "number": 10,
+    "verifiedAt": "2026-12-16",
+    "memberships": [
+      {
+        "name": "Mgr. Martin Cibulka, DiS.",
+        "body": "Komise pro sport"
+      }
+    ]
+  },
+  {
+    "name": "Beran Zdeněk",
+    "year": 2026,
+    "kind": "candidacy",
+    "list": "ODS s podporou KDU-ČSL",
+    "source": "https://volby.gov.cz/app/kv2026/cs/20261009/name-lists/%21_0__1100_1100_500208__4",
+    "number": 19,
+    "verifiedAt": "2026-12-16",
+    "memberships": [
+      {
+        "name": "Zdeněk Beran",
+        "body": "Komise pro informatiku"
+      }
+    ]
+  },
+  {
+    "name": "Červenka Jan Ing.",
+    "year": 2026,
+    "kind": "candidacy",
+    "list": "ODS s podporou KDU-ČSL",
+    "source": "https://volby.gov.cz/app/kv2026/cs/20261009/name-lists/%21_0__1100_1100_500208__4",
+    "number": 35,
+    "verifiedAt": "2026-12-16",
+    "memberships": [
+      {
+        "name": "Jan Červenka",
+        "body": "Komise pro obecní majetek"
+      }
+    ]
+  },
+  {
+    "name": "Jiran Jakub Mgr. MBA",
+    "year": 2026,
+    "kind": "candidacy",
+    "list": "Piráti",
+    "source": "https://volby.gov.cz/app/kv2026/cs/20261009/name-lists/%21_0__1100_1100_500208__6",
+    "number": 3,
+    "verifiedAt": "2026-12-16",
+    "memberships": [
+      {
+        "name": "Mgr. Jakub Jiran, MBA",
+        "body": "Komise pro bezpečnost"
+      },
+      {
+        "name": "Mgr. Jakub Jiran",
+        "body": "Kontrolní výbor"
+      }
+    ]
+  },
+  {
+    "name": "Borovička Jan Ing.",
+    "year": 2026,
+    "kind": "candidacy",
+    "list": "Piráti",
+    "source": "https://volby.gov.cz/app/kv2026/cs/20261009/name-lists/%21_0__1100_1100_500208__6",
+    "number": 4,
+    "verifiedAt": "2026-12-16",
+    "memberships": [
+      {
+        "name": "Ing. Jan Borovička",
+        "body": "Výbor pro rozpočtové a dotační vztahy s MHMP"
+      }
+    ]
+  },
+  {
+    "name": "Novák Michal MBA",
+    "year": 2026,
+    "kind": "candidacy",
+    "list": "Piráti",
+    "source": "https://volby.gov.cz/app/kv2026/cs/20261009/name-lists/%21_0__1100_1100_500208__6",
+    "number": 5,
+    "verifiedAt": "2026-12-16",
+    "memberships": [
+      {
+        "name": "Michal Novák, MBA",
+        "body": "Komise pro obecní majetek"
+      }
+    ]
+  },
+  {
+    "name": "Kolátor Jan Mgr.",
+    "year": 2026,
+    "kind": "candidacy",
+    "list": "Piráti",
+    "source": "https://volby.gov.cz/app/kv2026/cs/20261009/name-lists/%21_0__1100_1100_500208__6",
+    "number": 7,
+    "verifiedAt": "2026-12-16",
+    "memberships": [
+      {
+        "name": "Mgr. Jan Kolátor",
+        "body": "Komise pro informatiku"
+      }
+    ]
+  },
+  {
+    "name": "Mařík Tomáš Mgr.",
+    "year": 2026,
+    "kind": "candidacy",
+    "list": "Piráti",
+    "source": "https://volby.gov.cz/app/kv2026/cs/20261009/name-lists/%21_0__1100_1100_500208__6",
+    "number": 8,
+    "verifiedAt": "2026-12-16",
+    "memberships": [
+      {
+        "name": "Mgr. Tomáš Mařík",
+        "body": "Komise pro veřejný prostor, sousedské vztahy a spolupráci s SVJ a BD"
+      }
+    ]
+  },
+  {
+    "name": "Slávka Ivo Mgr.",
+    "year": 2026,
+    "kind": "candidacy",
+    "list": "Piráti",
+    "source": "https://volby.gov.cz/app/kv2026/cs/20261009/name-lists/%21_0__1100_1100_500208__6",
+    "number": 9,
+    "verifiedAt": "2026-12-16",
+    "memberships": [
+      {
+        "name": "Mgr. Ivo Slávka",
+        "body": "Komise pro obecní byty"
+      }
+    ]
+  },
+  {
+    "name": "Palán Ladislav Ing. Ph.D.",
+    "year": 2026,
+    "kind": "candidacy",
+    "list": "Piráti",
+    "source": "https://volby.gov.cz/app/kv2026/cs/20261009/name-lists/%21_0__1100_1100_500208__6",
+    "number": 10,
+    "verifiedAt": "2026-12-16",
+    "memberships": [
+      {
+        "name": "Ing. Ladislav Palán, Ph.D.",
+        "body": "Komise pro životní prostředí"
+      }
+    ]
+  },
+  {
+    "name": "Bísek Petr",
+    "year": 2026,
+    "kind": "candidacy",
+    "list": "Piráti",
+    "source": "https://volby.gov.cz/app/kv2026/cs/20261009/name-lists/%21_0__1100_1100_500208__6",
+    "number": 12,
+    "verifiedAt": "2026-12-16",
+    "memberships": [
+      {
+        "name": "Petr Bísek",
+        "body": "Komise pro sportovní granty, podporu mládeže a volnočasových aktivit"
+      }
+    ]
+  },
+  {
+    "name": "Susová Romana Mgr.",
+    "year": 2026,
+    "kind": "candidacy",
+    "list": "Piráti",
+    "source": "https://volby.gov.cz/app/kv2026/cs/20261009/name-lists/%21_0__1100_1100_500208__6",
+    "number": 13,
+    "verifiedAt": "2026-12-16",
+    "memberships": [
+      {
+        "name": "Mgr. Romana Susová",
+        "body": "Redakční rada časopisu Osmička"
+      }
+    ]
+  },
+  {
+    "name": "Sedlařík Adam",
+    "year": 2026,
+    "kind": "candidacy",
+    "list": "Piráti",
+    "source": "https://volby.gov.cz/app/kv2026/cs/20261009/name-lists/%21_0__1100_1100_500208__6",
+    "number": 14,
+    "verifiedAt": "2026-12-16",
+    "memberships": [
+      {
+        "name": "Adam Sedlařík",
+        "body": "Komise pro sociální věci a zdravotnictví"
+      }
+    ]
+  },
+  {
+    "name": "Ptáček Karel DiS., MBA",
+    "year": 2026,
+    "kind": "candidacy",
+    "list": "Piráti",
+    "source": "https://volby.gov.cz/app/kv2026/cs/20261009/name-lists/%21_0__1100_1100_500208__6",
+    "number": 17,
+    "verifiedAt": "2026-12-16",
+    "memberships": [
+      {
+        "name": "Karel Ptáček, DiS., MBA",
+        "body": "Komise pro územní rozvoj"
+      }
+    ]
+  },
+  {
+    "name": "Jakš Ondřej Bc.",
+    "year": 2026,
+    "kind": "candidacy",
+    "list": "Starostové a TOP 09",
+    "source": "https://volby.gov.cz/app/kv2026/cs/20261009/name-lists/%21_0__1100_1100_500208__7",
+    "number": 11,
+    "verifiedAt": "2026-12-16",
+    "memberships": [
+      {
+        "name": "Bc. Ondřej Jakš",
+        "body": "Komise pro bezpečnost"
+      },
+      {
+        "name": "Bc. Ondřej Jakš",
+        "body": "Komise pro informatiku"
+      },
+      {
+        "name": "Bc. Ondřej Jakš",
+        "body": "Finanční výbor"
+      }
+    ]
+  },
+  {
+    "name": "Bican Vojtěch",
+    "year": 2026,
+    "kind": "candidacy",
+    "list": "Starostové a TOP 09",
+    "source": "https://volby.gov.cz/app/kv2026/cs/20261009/name-lists/%21_0__1100_1100_500208__7",
+    "number": 14,
+    "verifiedAt": "2026-12-16",
+    "memberships": [
+      {
+        "name": "Vojtěch Bican",
+        "body": "Komise pro bezpečnost"
+      },
+      {
+        "name": "Vojtěch Bican",
+        "body": "Komise pro umění ve veřejném prostoru"
+      }
+    ]
+  },
+  {
+    "name": "Mazanec Hynek",
+    "year": 2026,
+    "kind": "candidacy",
+    "list": "Starostové a TOP 09",
+    "source": "https://volby.gov.cz/app/kv2026/cs/20261009/name-lists/%21_0__1100_1100_500208__7",
+    "number": 16,
+    "verifiedAt": "2026-12-16",
+    "memberships": [
+      {
+        "name": "Hynek Mazanec",
+        "body": "Komise pro výstavbu ZŠ Rohan"
+      }
+    ]
+  },
+  {
+    "name": "Křížková Martina Mgr. MBA",
+    "year": 2026,
+    "kind": "candidacy",
+    "list": "Starostové a TOP 09",
+    "source": "https://volby.gov.cz/app/kv2026/cs/20261009/name-lists/%21_0__1100_1100_500208__7",
+    "number": 17,
+    "verifiedAt": "2026-12-16",
+    "memberships": [
+      {
+        "name": "Martina Křížková",
+        "body": "Komise pro obecní byty"
+      },
+      {
+        "name": "Martina Křížková",
+        "body": "Komise pro sportovní granty, podporu mládeže a volnočasových aktivit"
+      }
+    ]
+  },
+  {
+    "name": "Garlík Bohumír prof. Ing. CSc., DBA",
+    "year": 2026,
+    "kind": "candidacy",
+    "list": "ANO",
+    "source": "https://volby.gov.cz/app/kv2026/cs/20261009/name-lists/%21_0__1100_1100_500208__9",
+    "number": 8,
+    "verifiedAt": "2026-12-16",
+    "memberships": [
+      {
+        "name": "prof. Ing. Bohumír Garlík. CSc., DBA",
+        "body": "Komise pro informatiku"
+      },
+      {
+        "name": "prof. Ing. Bohumír Garlík, CSc., BDA",
+        "body": "Komise pro územní rozvoj"
+      }
+    ]
+  },
+  {
+    "name": "Švandrlíková Markéta Bc.",
+    "year": 2026,
+    "kind": "candidacy",
+    "list": "ANO",
+    "source": "https://volby.gov.cz/app/kv2026/cs/20261009/name-lists/%21_0__1100_1100_500208__9",
+    "number": 10,
+    "verifiedAt": "2026-12-16",
+    "memberships": [
+      {
+        "name": "Bc. Markéta Švandrlíková",
+        "body": "Komise pro školství"
+      },
+      {
+        "name": "Bc. Markéta Švandrlíková",
+        "body": "Komise pro výstavbu ZŠ Rohan"
+      }
+    ]
+  },
+  {
+    "name": "Pechová Kateřina Bc. DiS.",
+    "year": 2026,
+    "kind": "candidacy",
+    "list": "ANO",
+    "source": "https://volby.gov.cz/app/kv2026/cs/20261009/name-lists/%21_0__1100_1100_500208__9",
+    "number": 11,
+    "verifiedAt": "2026-12-16",
+    "memberships": [
+      {
+        "name": "Bc. Kateřina Pechová, DiS.",
+        "body": "Komise pro školství"
+      }
+    ]
+  },
+  {
+    "name": "Stránská Kateřina Bc.",
+    "year": 2026,
+    "kind": "candidacy",
+    "list": "ANO",
+    "source": "https://volby.gov.cz/app/kv2026/cs/20261009/name-lists/%21_0__1100_1100_500208__9",
+    "number": 13,
+    "verifiedAt": "2026-12-16",
+    "memberships": [
+      {
+        "name": "Bc. Kateřina Stránská",
+        "body": "Komise pro kulturu"
+      },
+      {
+        "name": "Bc. Kateřina Stránská",
+        "body": "Komise pro veřejný prostor, sousedské vztahy a spolupráci s SVJ a BD"
+      }
+    ]
+  },
+  {
+    "name": "Voborníková Iveta Ing.",
+    "year": 2026,
+    "kind": "candidacy",
+    "list": "ANO",
+    "source": "https://volby.gov.cz/app/kv2026/cs/20261009/name-lists/%21_0__1100_1100_500208__9",
+    "number": 19,
+    "verifiedAt": "2026-12-16",
+    "memberships": [
+      {
+        "name": "Iveta Voborníková, DiS.",
+        "body": "Komise pro životní prostředí"
+      }
+    ]
+  }
+]
