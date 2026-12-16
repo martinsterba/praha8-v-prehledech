@@ -1,3 +1,4 @@
+import {personKey as personNorm,personIndex,matchPerson,annotateBodyMember,bodyMemberships} from './person-identity.js?v=20261216-1';
 const $=(s,e=document)=>e.querySelector(s), $$=(s,e=document)=>[...e.querySelectorAll(s)];
 const fmtDate=d=>new Intl.DateTimeFormat('cs-CZ').format(new Date(d+'T12:00:00'));
 const fmt=n=>Number.isFinite(Number(n))?Number(n).toLocaleString('cs-CZ'):'—';
@@ -27,6 +28,7 @@ try{await Promise.all(['usneseni','hlasovani','lide','organizace','meta'].map(as
  $('#retryInitialLoad').addEventListener('click',()=>location.reload());
  throw e;
 }
+const localPeopleIndex=personIndex(data.lide);
 try{data.organy=await load('organy')}catch{data.organy=[]}
 try{data.info106=await load('info106')}catch{data.info106=[]}
 try{data.uredniDeska=await load('uredni-deska')}catch{data.uredniDeska=[]}
@@ -149,11 +151,6 @@ function penize(){
  const host=$('#budgetResolutions');if(!budgetReady){host.innerHTML=`<div class="notice missing-data-notice"><b>Data nejsou načtena.</b> Rozpočtová usnesení se vybírají z kompletního datasetu Usnesení Rady a Zastupitelstva. Pro načtení spusťte <code>npm run sync:all</code>.</div>`;return}
  host.innerHTML=`<div id="countBudget" class="updated"></div><div id="rowsBudget" class="list"></div><div id="pagerBudget" class="pagination"></div>`;let page=1;const perPage=10;const draw=()=>{const pages=Math.max(1,Math.ceil(budgetRows.length/perPage));page=Math.min(page,pages);const shown=budgetRows.slice((page-1)*perPage,page*perPage);$('#countBudget').textContent=`Nalezeno ${budgetRows.length.toLocaleString('cs-CZ')} rozpočtových usnesení · stránka ${page} z ${pages}`;$('#rowsBudget').innerHTML=shown.map(x=>`<article class="item"><div class="meta"><b>${escapeHtml(x.organ||'')}</b><br>${x.date?fmtDate(x.date):'datum neuvedeno'}<br>${escapeHtml(x.id||'')}</div><div><h3>${escapeHtml(x.title)}</h3></div><a class="source" target="_blank" rel="noreferrer" href="${safeHref(x.url)}">Originál ↗</a></article>`).join('')||'<div class="empty">V načtených usneseních jsme zatím žádné rozpočtové usnesení nerozpoznali.</div>';$('#pagerBudget').innerHTML=pagerMarkup(page,pages);$$('#pagerBudget button[data-page]').forEach(b=>b.onclick=()=>{page=Number(b.dataset.page);draw();$('#countBudget').scrollIntoView({behavior:'smooth',block:'center'})})};draw();
 }
-function personNorm(name=''){
- const drop=new Set(['mgr','bc','ing','phdr','judr','rndr','mvdr','mga','doc','prof','phd','mba','mpa','ma','dis','csc','dba','bca','et']);
- const toks=String(name).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9 ]/g,' ').split(/\s+/).filter(Boolean).filter(x=>!drop.has(x)&&x.length>1);
- return toks.slice(0,2).sort().join(' ')
-}
 function givenName(p){
  const raw=String(p?.name||'').replace(/\b(Mgr|Bc|Ing|PhDr|JUDr|RNDr|MVDr|doc|prof|MBA|MPA|Ph\.D|DiS|CSc|DBA|BcA|M\.A)\.?\b/gi,'').replace(/[,]/g,' ').trim();
  const parts=raw.split(/\s+/).filter(Boolean);
@@ -252,11 +249,9 @@ function personFunctions(p){
  const sourceLoaded=(key)=>sourceComplete(key);
  groups.other=sourceLoaded('nationalRoles')?(p.otherRoles||[]).map(x=>({label:lowerRoleInitial(x.label||x.role||''),url:x.url||''})):[];
  if(['starosta','místostarosta','místostarostka','radní'].includes(p.role))groups.council.push({label:`${localRoleLabel(p)} · Rada městské části`,rank:0});
- for(const o of (data.organy||[])){
+ for(const {body:o,isChair} of bodyMemberships(localPeopleIndex,p,data.organy||[])){
    const typeRank=o.type==='Výbor zastupitelstva'?0:1;
-   if(o.chair&&personNorm(o.chair.name)===key)groups.bodies.push({label:`${shortBodyRole(p,true)} · ${o.name}`,rank:typeRank});
-   for(const m of (o.members||[]))if(personNorm(m.name)===key)groups.bodies.push({label:`${shortBodyRole(p,false)} · ${o.name}`,rank:10+typeRank});
-   for(const m of (o.citizens||[]))if(personNorm(m.name)===key)groups.bodies.push({label:`${shortBodyRole(p,false)} · ${o.name}`,rank:10+typeRank});
+   groups.bodies.push({label:`${shortBodyRole(p,isChair)} · ${o.name}`,rank:(isChair?0:10)+typeRank});
  }
  groups.bodies.sort((a,b)=>a.rank-b.rank||a.label.localeCompare(b.label,'cs'));
  groups.bodies=groups.bodies.map(x=>({...x,label:x.label.replace(/^(předseda|předsedkyně|člen|členka) (výboru|komise) · /i,'$1 · ')}));
@@ -328,14 +323,14 @@ function lide(){
  <section class="section people-section"><div class="section-head"><div><div class="kicker">Výkonné vedení</div><h2>Rada městské části</h2></div><p>${council.length} členů rady</p></div><div class="cards people-cards">${council.map(p=>personCard(p,{council:true,showAreas:true})).join('')}</div></section>
  <section class="section people-section"><div class="section-head"><div><div class="kicker">Zastupitelstvo</div><h2>Politické kluby</h2></div><p>${data.lide.length} zastupitelů celkem</p></div>${clubs.map(([club,arr])=>{let members=[...arr];members.sort((a,b)=>(b.isClubChair?1:0)-(a.isClubChair?1:0)||comparePersonSurname(a,b));return `<div class="club-block"><div class="club-head"><div class="club-title"><i style="background:${clubColor(club)}"></i><h3>${escapeHtml(clubDisplayName(club))}</h3></div><span>${members.length} ${members.length===1?'křeslo':'křesel'}</span></div><div class="cards people-cards">${members.map(p=>personCard(p)).join('')}</div></div>`}).join('')}</section>`)
 }
-function bodyPerson(p){return `<li><span class="person-line"><b>${escapeHtml(displayPersonName(p.name))}</b>${p.club?`<span class="member-club">${escapeHtml(p.club)}</span>`:''}</span>${p.role?`<span class="body-role">${escapeHtml(p.role)}</span>`:''}</li>`}
+function bodyPerson(p){p=annotateBodyMember(localPeopleIndex,p);return `<li><span class="person-line"><b>${escapeHtml(displayPersonName(p.name))}</b>${p.club?`<span class="member-club">${escapeHtml(p.club)}</span>`:''}</span>${p.role?`<span class="body-role">${escapeHtml(p.role)}</span>`:''}</li>`}
 function bodyRole(p,kind,isChair=false){
- const known=data.lide.find(x=>personNorm(x.name)===personNorm(p?.name));
+ const known=matchPerson(localPeopleIndex,p?.name);
  const female=femalePerson(known||p);
  return isChair?(female?'předsedkyně':'předseda'):(female?'členka':'člen');
 }
 function secretaryLabel(name=''){
- const p=data.lide.find(x=>personNorm(x.name)===personNorm(name))||{name};
+ const p=matchPerson(localPeopleIndex,name)||{name};
  return femalePerson(p)?'tajemnice':'tajemník';
 }
 function bodyMaterialsUrl(x){
