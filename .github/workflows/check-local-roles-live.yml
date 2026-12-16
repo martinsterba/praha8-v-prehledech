@@ -1,0 +1,46 @@
+name: "Ověření aktuálních klubů a komisí"
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/check-local-roles-live.yml']
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@a0853c24544627f65ddf259abe73b1d18a591444
+        with:
+          node-version: 24
+      - run: npm ci --ignore-scripts
+      - id: chrome
+        uses: browser-actions/setup-chrome@48ad923757ca74d66703209fe939badbdf80f2f4
+      - name: Ověřit živé stránky
+        env:
+          PUPPETEER_EXECUTABLE_PATH: ${{ steps.chrome.outputs.chrome-path }}
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import puppeteer from 'puppeteer-core';
+          const browser=await puppeteer.launch({headless:true,executablePath:process.env.PUPPETEER_EXECUTABLE_PATH,args:['--no-sandbox']});
+          async function read(url){
+            const page=await browser.newPage();
+            try{
+              const r=await page.goto(url,{waitUntil:'domcontentloaded',timeout:30000});
+              if(!r?.ok())throw Error('HTTP '+r?.status());
+              return await page.evaluate(()=>({lines:(document.querySelector('main')||document.body).innerText.split('\n').map(s=>s.trim()).filter(Boolean),links:[...document.querySelectorAll('a[href]')].map(a=>({name:a.textContent.trim(),url:a.href}))}));
+            }finally{await page.close()}
+          }
+          try{
+            const index=await read('https://www.praha8.cz/politicke-kluby.html');
+            const links=[...new Map(index.links.filter(x=>/^(Klub |Společně pro Prahu 8|SPD a Trikolora)/i.test(x.name)).map(x=>[x.url,x])).values()];
+            console.log('CLUB_LINKS '+JSON.stringify(links));
+            for(const l of links){try{const p=await read(l.url);console.log('CLUB '+JSON.stringify({name:l.name,url:l.url,lines:p.lines.slice(0,100)}))}catch(e){console.log('FAIL '+l.url+' '+e.message)}}
+            const bodies=JSON.parse(fs.readFileSync('data/organy.json','utf8'));
+            await Promise.all([...new Set(bodies.map(x=>x.url))].map(async url=>{try{const p=await read(url);console.log('BODY '+JSON.stringify({url,lines:p.lines.filter(s=>/Chamula|Musil|Členové|Předsed|Aktualizováno/i.test(s))}))}catch(e){console.log('FAIL '+url+' '+e.message)}}));
+          }finally{await browser.close()}
+          NODE
