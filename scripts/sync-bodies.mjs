@@ -28,7 +28,8 @@ async function goto(page,url,attempts=3){
   let last;
   for(let i=1;i<=attempts;i++){
     try{
-      await page.goto(url,{waitUntil:'domcontentloaded',timeout:30000});
+      const r=await page.goto(url,{waitUntil:'domcontentloaded',timeout:30000});
+      if(!r?.ok())throw Error('HTTP '+r?.status()+' '+url);
       return;
     }catch(e){
       last=e;
@@ -170,7 +171,10 @@ try{
   if(committees.length<2)throw new Error('Kontrola úplnosti orgánů neprošla. Dataset nepřepisuji.');
 
   bodies.sort((a,b)=>a.type.localeCompare(b.type,'cs')||a.name.localeCompare(b.name,'cs'));
-  await writeFile(bodiesPath,JSON.stringify(annotateBodies(people,bodies),null,2)+'\n');
+  const annotated=annotateBodies(people,bodies);
+  const unmatched=annotated.flatMap(b=>b.members.filter(m=>!m.club).map(m=>b.name+': '+m.name));
+  if(unmatched.length)throw Error('Členy z řad zastupitelů nelze jednoznačně spárovat: '+unmatched.join(' | '));
+  await writeFile(bodiesPath,JSON.stringify(annotated,null,2)+'\n');
 
   const status=await readJson(statusPath,{});
   status.bodies={status:'data načtena',count:bodies.length,updated:new Date().toISOString(),mode:'aktualizováno',commissions:commissions.length,committees:committees.length,specialBodies:specialBodies.length,specialBodiesPreserved:preservedSpecialBodies};
