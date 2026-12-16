@@ -56,7 +56,7 @@ try{
  const peopleIndex=personIndex(people);
  await page.evaluate(()=>{location.hash='#/lide'});
  await waitHeading('Kdo rozhoduje na Praze 8');
- const cards=await page.$eval('.person-card',cards=>cards.map(c=>({name:c.querySelector('h3')?.textContent||'',chair:!!c.querySelector('.chair-badge'),memberships:[...c.querySelectorAll('.function-group')].filter(g=>g.querySelector('.areas-label')?.textContent==='MČ Praha 8').flatMap(g=>[...g.querySelectorAll('.membership-row')].map(r=>r.textContent.trim()))})));
+ const cards=await page.$$eval('.person-card',cards=>cards.map(c=>({name:c.querySelector('h3')?.textContent||'',chair:!!c.querySelector('.chair-badge'),memberships:[...c.querySelectorAll('.function-group')].filter(g=>g.querySelector('.areas-label')?.textContent==='MČ Praha 8').flatMap(g=>[...g.querySelectorAll('.membership-row')].map(r=>r.textContent.trim()))})));
  for(const p of people){
   const found=cards.filter(c=>personKey(c.name)===personKey(p.name));
   assert.ok(found.length,'Karta zastupitele chybí: '+p.name);
@@ -68,7 +68,7 @@ try{
  }
  await page.evaluate(()=>{location.hash='#/organy'});
  await waitHeading('Výbory a další orgány');
- const bodyCards=await page.$eval('.body-card',cards=>cards.map(c=>({name:c.querySelector('h3')?.textContent||'',members:[...c.querySelectorAll('.body-members:not(.citizen-members) li,.body-chair .person-line')].map(r=>({name:r.querySelector('b')?.textContent||'',club:r.querySelector('.member-club')?.textContent||''}))})));
+ const bodyCards=await page.$$eval('.body-card',cards=>cards.map(c=>({name:c.querySelector('h3')?.textContent||'',members:[...c.querySelectorAll('.body-members:not(.citizen-members) li,.body-chair .person-line')].map(r=>({name:r.querySelector('b')?.textContent||'',club:r.querySelector('.member-club')?.textContent||''}))})));
  for(const b of bodies){
   const card=bodyCards.find(c=>c.name===b.name.replace(/\s+MČ Praha 8$/i,''));
   assert.ok(card,'Chybí karta orgánu '+b.name);
