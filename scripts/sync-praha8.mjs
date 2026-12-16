@@ -607,7 +607,7 @@ async function syncBodies(browser,people){
       // U povodňové komise jsou na stránce všichni pod „Členové komise“; zastupitele mezi nimi rozpoznáme podle seznamu lidí.
       const citizens=[];
       for(const n of (x.citizens||[])){
-        if(affiliation.has(personKey(n))) memberNames.push(n); else citizens.push(n);
+        if(matchPerson(affiliation,n)) memberNames.push(n); else citizens.push(n);
       }
       const chair=x.chair?annotate(x.chair):null;
       const members=memberNames.map(annotate);
@@ -622,7 +622,7 @@ async function syncBodies(browser,people){
   await page.close();
   // Komise pro sociálně-právní ochranu dětí je zvláštní orgán MČ, nikoli komise Rady.
   // Starší struktura webu ji mohla načíst duplicitně mezi komisemi; ponecháme pouze záznam typu Zvláštní orgán.
-  const cleanedBodies=bodies.filter(x=>!(x.type==='Komise rady' && /sociálně-právní ochranu dětí/i.test(x.name||'')));
+  const cleanedBodies=annotateBodies(people,bodies.filter(x=>!(x.type==='Komise rady' && /sociálně-právní ochranu dětí/i.test(x.name||''))));
   await writeFile(resolve(root,'data/organy.json'),JSON.stringify(cleanedBodies,null,2));
   return cleanedBodies;
 }
