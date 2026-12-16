@@ -38,3 +38,10 @@ export function bodyMemberships(index,person,bodies){
   }
   return result;
 }
+
+export function clubChairName(lines=[]){
+  const found=lines.map((x,i)=>({text:String(x).trim(),i})).filter(x=>/^Předsed(?:a|kyně)\s*:/i.test(x.text)||/^Předsed(?:a|kyně)$/i.test(x.text));
+  if(found.length!==1)return '';
+  const {text,i}=found[0];
+  return (text.replace(/^Předsed(?:a|kyně)\s*:?\s*/i,'')||String(lines[i+1]||'')).replace(/^[-•]\s*/,'').trim();
+}
