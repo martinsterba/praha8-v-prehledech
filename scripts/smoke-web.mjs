@@ -91,7 +91,9 @@ try{
   for(const [i,p] of (b.citizens||[]).entries()){
    const matches=engagement.filter(e=>e.memberships.some(m=>exact(m.name)===exact(p.name)&&exact(m.body)===exact(b.name)));
    const e=matches.length===1&&!p.club?matches[0]:null;
-   assert.equal(card.rows[i].label,e?'Kandidatura '+e.year+' · '+e.list:'','Nesouhlasí kandidatura '+p.name+' / '+b.name);
+   const expectedLabel=e?(e.list==='Starostové a TOP 09'?'STAN + TOP 09 - Společně pro Prahu 8':e.list):'';
+   if(e)assert.ok(people.some(p=>p.club===expectedLabel),'Označení musí odpovídat názvu zastupitelského klubu');
+   assert.equal(card.rows[i].label,expectedLabel,'Nesouhlasí označení kandidatury '+p.name+' / '+b.name);
    if(e){assert.equal(card.rows[i].url,new URL(e.source).href);annotated++}
   }
  }
