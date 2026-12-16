@@ -8,6 +8,8 @@ on:
     branches: [main]
     paths:
       - 'package.json'
+      - 'data/lide.json'
+      - 'data/organy.json'
       - 'index.html'
       - '_headers'
       - 'wrangler.scheduler.toml'
@@ -18,6 +20,8 @@ on:
   pull_request:
     paths:
       - 'package.json'
+      - 'data/lide.json'
+      - 'data/organy.json'
       - 'index.html'
       - '_headers'
       - 'wrangler.scheduler.toml'
@@ -63,6 +67,8 @@ jobs:
           test "$(cat data/source.json)" = new
           test ! -e data/partial.json
           echo "OK: úspěšný zdroj zachován, neúspěšný vrácen do původního stavu."
+      - name: Ověřit shodu zastupitelů, klubů a členství
+        run: node scripts/test-local-roles.mjs
       - name: Kontrola závislostí
         run: npm audit --audit-level=high
       - name: Ověřit časová pásma a chování externího plánovače
