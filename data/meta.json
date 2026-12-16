@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "mode": "synced",
   "resolutions": 16174,
   "resolutionsRada": 14885,
@@ -9,8 +9,8 @@
   "organizations": 41,
   "organizationsWithIco": 41,
   "bodies": 20,
-  "info106": 1825,
-  "noticeBoard": 85,
+  "info106": 1864,
+  "noticeBoard": 75,
   "contracts": 6589,
   "contractsValidation": "open-data-complete",
   "detailRemaining": 16174,
