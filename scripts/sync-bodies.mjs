@@ -1,3 +1,4 @@
+import {personIndex,matchPerson,annotateBodies} from '../person-identity.js';
 import {readFile,writeFile} from 'node:fs/promises';
 import {existsSync} from 'node:fs';
 import {resolve} from 'node:path';
@@ -11,11 +12,6 @@ const UA='Praha8Prehledy/1.7 (+public-data-indexer; public sources only)';
 
 const readJson=async(path,fallback)=>{try{return JSON.parse(await readFile(path,'utf8'))}catch{return fallback}};
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
-const norm=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
-const personKey=(name='')=>{
-  const drop=new Set(['mgr','bc','ing','phdr','judr','rndr','mvdr','doc','prof','phd','mba','mpa','ma','dis','csc','dba','bca','et']);
-  return norm(name).split(/\s+/).filter(Boolean).filter(x=>!drop.has(x)&&x.length>1).slice(0,2).sort().join(' ');
-};
 function findChrome(){
   const candidates=[
     '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
@@ -45,8 +41,8 @@ async function goto(page,url,attempts=3){
 const people=await readJson(peoplePath,[]);
 const previousBodies=await readJson(bodiesPath,[]);
 if(!Array.isArray(people)||!people.length)throw new Error('Chybí data/lide.json. Nejprve načtěte zastupitelstvo.');
-const affiliation=new Map(people.map(p=>[personKey(p.name),p.club||'']));
-const annotate=name=>({name,club:affiliation.get(personKey(name))||''});
+const affiliation=personIndex(people);
+const annotate=name=>({name,club:matchPerson(affiliation,name)?.club||''});
 
 const browser=await puppeteer.launch({headless:true,executablePath:findChrome(),args:['--no-sandbox','--disable-setuid-sandbox']});
 const page=await browser.newPage();
@@ -174,7 +170,7 @@ try{
   if(committees.length<2)throw new Error('Kontrola úplnosti orgánů neprošla. Dataset nepřepisuji.');
 
   bodies.sort((a,b)=>a.type.localeCompare(b.type,'cs')||a.name.localeCompare(b.name,'cs'));
-  await writeFile(bodiesPath,JSON.stringify(bodies,null,2)+'\n');
+  await writeFile(bodiesPath,JSON.stringify(annotateBodies(people,bodies),null,2)+'\n');
 
   const status=await readJson(statusPath,{});
   status.bodies={status:'data načtena',count:bodies.length,updated:new Date().toISOString(),mode:'aktualizováno',commissions:commissions.length,committees:committees.length,specialBodies:specialBodies.length,specialBodiesPreserved:preservedSpecialBodies};
