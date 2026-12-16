@@ -1,3 +1,4 @@
+import {personKey,personIndex,bodyMemberships} from '../person-identity.js';
 import assert from 'node:assert/strict';
 import {createServer} from 'node:http';
 import {createReadStream} from 'node:fs';
@@ -49,6 +50,32 @@ try{
   ['zdroje','Jak to funguje a odkud jsou data']
  ];
  for(const [route,expected] of routes){await page.evaluate(r=>{location.hash='#/'+r},route);await waitHeading(expected)}
+ // Ověřit skutečné vykreslení členství a klubů, ne jen existenci stránek.
+ const people=JSON.parse(await readFile(resolve(root,'data/lide.json'),'utf8'));
+ const bodies=JSON.parse(await readFile(resolve(root,'data/organy.json'),'utf8'));
+ const peopleIndex=personIndex(people);
+ await page.evaluate(()=>{location.hash='#/lide'});
+ await waitHeading('Kdo rozhoduje na Praze 8');
+ const cards=await page.$eval('.person-card',cards=>cards.map(c=>({name:c.querySelector('h3')?.textContent||'',chair:!!c.querySelector('.chair-badge'),memberships:[...c.querySelectorAll('.function-group')].filter(g=>g.querySelector('.areas-label')?.textContent==='MČ Praha 8').flatMap(g=>[...g.querySelectorAll('.membership-row')].map(r=>r.textContent.trim()))})));
+ for(const p of people){
+  const found=cards.filter(c=>personKey(c.name)===personKey(p.name));
+  assert.ok(found.length,'Karta zastupitele chybí: '+p.name);
+  assert.equal(found.some(c=>c.chair),!!p.isClubChair,'Předseda klubu: '+p.name);
+  const rendered=new Set(found.flatMap(c=>c.memberships).map(s=>s.split(' · ').slice(1).join(' · ').trim()));
+  const expected=bodyMemberships(peopleIndex,p,bodies).map(m=>m.body.name);
+  for(const name of expected)assert.ok(rendered.has(name),'Chybí členství na kartě '+p.name+' / '+name);
+  for(const b of bodies)assert.equal(rendered.has(b.name),expected.includes(b.name),'Nesouhlasí členství '+p.name+' / '+b.name);
+ }
+ await page.evaluate(()=>{location.hash='#/organy'});
+ await waitHeading('Výbory a další orgány');
+ const bodyCards=await page.$eval('.body-card',cards=>cards.map(c=>({name:c.querySelector('h3')?.textContent||'',members:[...c.querySelectorAll('.body-members:not(.citizen-members) li,.body-chair .person-line')].map(r=>({name:r.querySelector('b')?.textContent||'',club:r.querySelector('.member-club')?.textContent||''}))})));
+ for(const b of bodies){
+  const card=bodyCards.find(c=>c.name===b.name.replace(/\s+MČ Praha 8$/i,''));
+  assert.ok(card,'Chybí karta orgánu '+b.name);
+  const expected=[b.chair,...(b.members||[])].filter(Boolean);
+  assert.deepEqual(card.members.map(m=>m.club),expected.map(m=>m.club||''),'Nesouhlasí kluby na kartě orgánu '+b.name);
+ }
+ console.log('OK: všech '+people.length+' karet zastupitelů a '+bodies.length+' orgánů, členství a klubová příslušnost.');
  const csp=await page.evaluate(()=>window.__cspViolations.filter(x=>x.directive.startsWith('script-src')&&x.blocked==='inline'));
  assert.deepEqual(csp,[],'CSP zablokovala interní inline skript');
  assert.deepEqual(errors,[],'Chyba JavaScriptu');
