@@ -1,3 +1,4 @@
+import {personKey} from '../person-identity.js';
 import {spawn} from 'node:child_process';
 import {readFile,writeFile} from 'node:fs/promises';
 import {resolve} from 'node:path';
@@ -8,11 +9,6 @@ const bodiesScript=resolve(root,'scripts','sync-bodies.mjs');
 const peoplePath=resolve(root,'data','lide.json');
 const statusPath=resolve(root,'data','source-status.json');
 
-const personKey=(name='')=>{
-  const drop=new Set(['mgr','bc','ing','phdr','judr','rndr','mvdr','doc','prof','phd','mba','mpa','ma','dis','csc','dba','bca','et']);
-  const toks=String(name).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9 ]/g,' ').split(/\s+/).filter(Boolean).filter(x=>!drop.has(x)&&x.length>1);
-  return toks.slice(0,2).sort().join(' ');
-};
 const readJson=async(path,fallback)=>{try{return JSON.parse(await readFile(path,'utf8'))}catch{return fallback}};
 const runCommand=(command,args=[])=>new Promise((ok,fail)=>{
   const child=spawn(command,args,{cwd:root,stdio:'inherit',env:process.env});
