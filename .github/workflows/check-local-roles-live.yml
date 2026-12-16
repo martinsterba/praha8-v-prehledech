@@ -41,6 +41,8 @@ jobs:
             console.log('CLUB_LINKS '+JSON.stringify(links));
             for(const l of links){try{const p=await read(l.url);console.log('CLUB '+JSON.stringify({name:l.name,url:l.url,lines:p.lines.slice(0,100)}))}catch(e){console.log('FAIL '+l.url+' '+e.message)}}
             const bodies=JSON.parse(fs.readFileSync('data/organy.json','utf8'));
-            await Promise.all([...new Set(bodies.map(x=>x.url))].map(async url=>{try{const p=await read(url);console.log('BODY '+JSON.stringify({url,lines:p.lines.filter(s=>/Chamula|Musil|Členové|Předsed|Aktualizováno/i.test(s))}))}catch(e){console.log('FAIL '+url+' '+e.message)}}));
+            const directory=await read('https://www.praha8.cz/komise-rady-mestske-casti-praha-8.html');
+            console.log('DIRECTORY '+JSON.stringify(directory.links.filter(x=>/^(Komise pro|Redakční rada)/i.test(x.name))));
+            await Promise.all([...new Set(bodies.map(x=>x.url.replace('https://m.praha8.cz/','https://www.praha8.cz/')).concat(directory.links.filter(x=>/^(Komise pro|Redakční rada)/i.test(x.name)).map(x=>x.url)))].map(async url=>{try{const p=await read(url);console.log('BODY '+JSON.stringify({url,lines:p.lines.filter(s=>/Chamula|Musil|Členové|Předsed|Aktualizováno/i.test(s))}))}catch(e){console.log('FAIL '+url+' '+e.message)}}));
           }finally{await browser.close()}
           NODE
