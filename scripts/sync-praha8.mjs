@@ -1,3 +1,4 @@
+import {personKey,personIndex,matchPerson,clubChairName,annotateBodies} from '../person-identity.js';
 import {writeFile, readFile, readdir, mkdir} from 'node:fs/promises';
 import {existsSync} from 'node:fs';
 import {resolve} from 'node:path';
@@ -468,44 +469,40 @@ async function syncPeople(browser){
   await writeFile(resolve(root,'data/lide.json'),JSON.stringify(dedup,null,2));return dedup;
 }
 
-function personKey(name=''){
-  const drop=new Set(['mgr','bc','ing','phdr','judr','rndr','mvdr','mga','doc','prof','phd','mba','mpa','ma','dis','csc','dba','bca','et']);
-  const toks=String(name).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9 ]/g,' ').split(/\s+/).filter(Boolean).filter(x=>!drop.has(x)&&x.length>1);
-  return toks.slice(0,2).sort().join(' ');
-}
 async function syncClubChairs(browser,people){
   const page=await browser.newPage();await page.setUserAgent(UA);
-  const list='https://www.praha8.cz/politicke-kluby.html';
-  await page.goto(list,{waitUntil:'domcontentloaded',timeout:30000});
-  const links=await page.evaluate(()=>[...document.querySelectorAll('a[href]')].map(a=>({text:(a.textContent||'').replace(/\s+/g,' ').trim(),url:a.href})).filter(x=>/^(Klub |Společně pro Prahu 8|SPD a Trikolora)/i.test(x.text)));
-  const chairKeys=new Set();
-  for(const link of [...new Map(links.map(x=>[x.url,x])).values()]){
-    try{
-      await page.goto(link.url,{waitUntil:'domcontentloaded',timeout:20000});
-      const chair=await page.evaluate(()=>{
-        const lines=(document.querySelector('main')||document.body).innerText.split('\n').map(x=>x.replace(/\s+/g,' ').trim()).filter(Boolean);
-        const i=lines.findIndex(x=>/^Předseda:?$/i.test(x));
-        return i>=0?(lines[i+1]||'').replace(/^[-•]\s*/,''):'';
-      });
-      if(chair)chairKeys.add(personKey(chair));
-    }catch{}
-  }
-  await page.close();
-  const out=people.map(p=>({
-    ...p,
-    role:String(p.role||'').trim().toLocaleLowerCase('cs-CZ'),
-    isClubChair:chairKeys.has(personKey(p.name))
-  }));
-  await writeFile(resolve(root,'data/lide.json'),JSON.stringify(out,null,2));
-  return out;
+  const index=personIndex(people);
+  const expected=new Set(people.map(p=>p.club).filter(c=>c&&c!=='Bez klubu'));
+  const chairs=new Map();
+  try{
+    const list='https://www.praha8.cz/politicke-kluby.html';
+    const response=await page.goto(list,{waitUntil:'domcontentloaded',timeout:30000});
+    if(!response?.ok())throw Error('Politické kluby: HTTP '+response?.status());
+    const links=await page.evaluate(()=>[...document.querySelectorAll('a[href]')].map(a=>({text:(a.textContent||'').replace(/\s+/g,' ').trim(),url:a.href})).filter(x=>/^Klub /i.test(x.text)&&new URL(x.url).hostname==='www.praha8.cz'));
+    for(const link of [...new Map(links.map(x=>[x.url,x])).values()]){
+      const r=await page.goto(link.url,{waitUntil:'domcontentloaded',timeout:30000});
+      if(!r?.ok())throw Error('Klub: HTTP '+r?.status()+' '+link.url);
+      const lines=await page.evaluate(()=>(document.querySelector('main')||document.body).innerText.split('\n').map(x=>x.replace(/\s+/g,' ').trim()).filter(Boolean));
+      const name=clubChairName(lines),p=matchPerson(index,name);
+      if(!p||!expected.has(p.club)||chairs.has(p.club))throw Error('Nejednoznačný předseda/předsedkyně klubu: '+link.url+' '+name);
+      // Potvrdit, že stránka obsahuje členy stejného aktuálního klubu.
+      const members=lines.map(n=>matchPerson(index,n)).filter(Boolean);
+      if(members.some(m=>m.club!==p.club)||new Set(members).size!==people.filter(m=>m.club===p.club).length)throw Error('Neúplné nebo nesouhlasící složení klubu: '+link.url);
+      chairs.set(p.club,p);
+      console.log('   Klub '+p.club+': '+name);
+    }
+    if(chairs.size!==expected.size)throw Error('Kluby: ověřeno '+chairs.size+'/'+expected.size);
+  }finally{await page.close().catch(()=>{})}
+  const out=people.map(p=>({...p,role:String(p.role||'').trim().toLocaleLowerCase('cs-CZ'),isClubChair:chairs.get(p.club)===p}));
+  await writeFile(resolve(root,'data/lide.json'),JSON.stringify(out,null,2));return out;
 }
 
 function splitPeopleText(text=''){
   return String(text).split(/\n|;|,\s*(?=[A-ZÁ-Ž])/).map(x=>x.replace(/^[-•]\s*/,'').trim()).filter(x=>x.length>2);
 }
 async function syncBodies(browser,people){
-  const affiliation=new Map(people.map(p=>[personKey(p.name),p.club]));
-  const annotate=name=>({name,club:affiliation.get(personKey(name))||''});
+  const affiliation=personIndex(people);
+  const annotate=name=>({name,club:matchPerson(affiliation,name)?.club||''});
   const page=await browser.newPage();await page.setUserAgent(UA);
   const bodies=[];
   // Komise – seznam obsahuje odkazy na jednotlivé detailní stránky.
