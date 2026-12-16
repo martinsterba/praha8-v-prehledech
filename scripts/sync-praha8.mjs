@@ -466,7 +466,7 @@ async function syncPeople(browser){
   await page.close();
   const dedup=[...new Map(people.map(x=>[(x.email||x.name).toLowerCase(),x])).values()];
   if(dedup.length!==45)throw new Error(`Seznam zastupitelů: našel jsem ${dedup.length}, ale oficiální stránka uvádí 45.`);
-  await writeFile(resolve(root,'data/lide.json'),JSON.stringify(dedup,null,2));return dedup;
+  return dedup;
 }
 
 async function syncClubChairs(browser,people){
@@ -494,7 +494,7 @@ async function syncClubChairs(browser,people){
     if(chairs.size!==expected.size)throw Error('Kluby: ověřeno '+chairs.size+'/'+expected.size);
   }finally{await page.close().catch(()=>{})}
   const out=people.map(p=>({...p,role:String(p.role||'').trim().toLocaleLowerCase('cs-CZ'),isClubChair:chairs.get(p.club)===p}));
-  await writeFile(resolve(root,'data/lide.json'),JSON.stringify(out,null,2));return out;
+  return out;
 }
 
 function splitPeopleText(text=''){
@@ -1966,6 +1966,7 @@ async function main(){
         freshPeople=await syncClubChairs(browser,freshPeople);
         const previousByKey=new Map(previousPeople.map(p=>[personKey(p.name),p]));
         people=freshPeople.map(p=>{const old=previousByKey.get(personKey(p.name))||{};return {...p,magistrateRoles:old.magistrateRoles||[],hmpCompanyRoles:old.hmpCompanyRoles||[],otherRoles:old.otherRoles||[]}});
+        await writeFile(resolve(root,'data/lide.json'),JSON.stringify(people,null,2));
       }
       if(refreshBodies)bodies=await syncBodies(browser,people);
       console.log(`   ${people.length} zastupitelů · ${bodies.length} komisí, výborů a zvláštních orgánů.`);
