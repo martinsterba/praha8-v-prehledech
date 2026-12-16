@@ -8,7 +8,7 @@ permissions:
 jobs:
   inspect:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
         with:
@@ -19,30 +19,38 @@ jobs:
       - run: npm ci --ignore-scripts
       - id: chrome
         uses: browser-actions/setup-chrome@48ad923757ca74d66703209fe939badbdf80f2f4
-      - name: Ověřit živé stránky
-        env:
-          PUPPETEER_EXECUTABLE_PATH: ${{ steps.chrome.outputs.chrome-path }}
+      - name: Zkontrolovat případná usnesení o členství
         run: |
           node --input-type=module <<'NODE'
           import fs from 'node:fs';
-          import puppeteer from 'puppeteer-core';
-          const browser=await puppeteer.launch({headless:true,executablePath:process.env.PUPPETEER_EXECUTABLE_PATH,args:['--no-sandbox']});
-          async function read(url){
-            const page=await browser.newPage();
-            try{
-              const r=await page.goto(url,{waitUntil:'domcontentloaded',timeout:30000});
-              if(!r?.ok())throw Error('HTTP '+r?.status());
-              return await page.evaluate(()=>({lines:(document.querySelector('main')||document.body).innerText.split('\n').map(s=>s.trim()).filter(Boolean),links:[...document.querySelectorAll('a[href]')].map(a=>({name:a.textContent.trim(),url:a.href}))}));
-            }finally{await page.close()}
+          const rows=JSON.parse(fs.readFileSync('data/usneseni.json','utf8'));
+          const selected=rows.filter(x=>String(x.date||'')>='2026-10-09'&&/komis|výbor/i.test(x.title||'')&&/jmenov|zřízen|složen|volb|odvol|člen/i.test(x.title||''));
+          for(const x of selected) console.log('RESOLUTION '+JSON.stringify({title:x.title,id:x.id,url:x.url,date:x.date,mentionsChamula:/chamula/i.test(JSON.stringify(x)),content:String(x.content||'').slice(0,250)}));
+          NODE
+      - name: Ověřit skutečnou aktualizaci klubů a orgánů
+        env:
+          PUPPETEER_EXECUTABLE_PATH: ${{ steps.chrome.outputs.chrome-path }}
+        run: |
+          cp data/lide.json "$RUNNER_TEMP/people-before.json"
+          cp data/organy.json "$RUNNER_TEMP/bodies-before.json"
+          npm run sync:local
+          node scripts/test-local-roles.mjs
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import assert from 'node:assert/strict';
+          import {personKey,personIndex,bodyMemberships} from './person-identity.js';
+          const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
+          const before=read(process.env.RUNNER_TEMP+'/people-before.json'),people=read('data/lide.json'),bodies=read('data/organy.json'),oldBodies=read(process.env.RUNNER_TEMP+'/bodies-before.json');
+          const index=personIndex(people);
+          assert.equal(people.length,45);
+          assert.equal(bodies.length,20);
+          for(const p of people){
+            const old=before.find(x=>personKey(x.name)===personKey(p.name));
+            for(const field of ['magistrateRoles','hmpCompanyRoles','otherRoles'])assert.deepEqual(p[field]||[],old?.[field]||[],'Změna nesouvisející role '+p.name);
+            if(/Chamula|Musil Tom|Gattermayer|Solomon/.test(p.name))console.log('MEMBERSHIPS '+JSON.stringify({name:p.name,chair:p.isClubChair,bodies:bodyMemberships(index,p,bodies).map(m=>({name:m.body.name,isChair:m.isChair}))}));
           }
-          try{
-            const index=await read('https://www.praha8.cz/politicke-kluby.html');
-            const links=[...new Map(index.links.filter(x=>/^(Klub |Společně pro Prahu 8|SPD a Trikolora)/i.test(x.name)).map(x=>[x.url,x])).values()];
-            console.log('CLUB_LINKS '+JSON.stringify(links));
-            for(const l of links){try{const p=await read(l.url);console.log('CLUB '+JSON.stringify({name:l.name,url:l.url,lines:p.lines.slice(0,100)}))}catch(e){console.log('FAIL '+l.url+' '+e.message)}}
-            const bodies=JSON.parse(fs.readFileSync('data/organy.json','utf8'));
-            const directory=await read('https://www.praha8.cz/komise-rady-mestske-casti-praha-8.html');
-            console.log('DIRECTORY '+JSON.stringify(directory.links.filter(x=>/^(Komise pro|Redakční rada)/i.test(x.name))));
-            await Promise.all([...new Set(bodies.map(x=>x.url.replace('https://m.praha8.cz/','https://www.praha8.cz/')).concat(directory.links.filter(x=>/^(Komise pro|Redakční rada)/i.test(x.name)).map(x=>x.url)))].map(async url=>{try{const p=await read(url);console.log('BODY '+JSON.stringify({url,lines:p.lines.filter(s=>/Chamula|Musil|Členové|Předsed|Aktualizováno/i.test(s))}))}catch(e){console.log('FAIL '+url+' '+e.message)}}));
-          }finally{await browser.close()}
+          for(const b of bodies){
+            const old=oldBodies.find(x=>x.name===b.name);
+            if(JSON.stringify(old)!==JSON.stringify(b))console.log('CHANGED_BODY '+JSON.stringify({name:b.name,before:old,after:b}));
+          }
           NODE
