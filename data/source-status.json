@@ -65,21 +65,21 @@
   },
   "resolutions": {
     "status": "data načtena",
-    "count": 16174,
-    "updated": "2026-12-20T10:47:39.209Z",
+    "count": 16188,
+    "updated": "2026-12-21T12:56:18.212Z",
     "mode": "aktualizováno"
   },
   "voting": {
     "status": "data načtena",
     "count": 1274,
-    "updated": "2026-12-20T10:54:35.859Z",
+    "updated": "2026-12-21T13:03:59.570Z",
     "mode": "aktualizováno",
     "meetings": 55
   },
   "info106": {
     "status": "data načtena",
-    "count": 1872,
-    "updated": "2026-12-20T10:52:46.340Z",
+    "count": 1898,
+    "updated": "2026-12-21T13:01:16.837Z",
     "mode": "aktualizováno"
   },
   "noticeboard": {
@@ -103,7 +103,7 @@
   "news": {
     "status": "data načtena",
     "count": 3,
-    "updated": "2026-12-20T10:54:33.664Z",
+    "updated": "2026-12-21T13:03:57.113Z",
     "mode": "aktualizováno",
     "feeds": 8,
     "listingPages": 3,
