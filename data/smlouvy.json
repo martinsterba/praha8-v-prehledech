@@ -1,6 +1,132 @@
 {
   "contracts": [
     {
+      "id": "40929607",
+      "idContract": "38510467",
+      "url": "https://smlouvy.gov.cz/smlouva/40929607",
+      "subject": "Objednávka - vícepráce PROXIO 4.Q. 2026",
+      "published": "2026-12-22",
+      "signed": "2026-12-22",
+      "valueCzk": 172576.25,
+      "valueVatCzk": 172576.25,
+      "valueNoVatCzk": 142625,
+      "counterparties": [
+        {
+          "name": "MARBES CONSULTING s.r.o.",
+          "ico": "25212079",
+          "box": "wpij5fv"
+        }
+      ],
+      "counterparty": "MARBES CONSULTING s.r.o.",
+      "publisher": "Městská část Praha 8",
+      "publisherIco": "00063797"
+    },
+    {
+      "id": "40900511",
+      "idContract": "38482551",
+      "url": "https://smlouvy.gov.cz/smlouva/40900511",
+      "subject": "Smlouva o zřízení věcného břemena",
+      "published": "2026-12-21",
+      "signed": "2026-11-04",
+      "valueCzk": 19626,
+      "valueVatCzk": 19626,
+      "valueNoVatCzk": 16220,
+      "counterparties": [
+        {
+          "name": "CETIN a.s.",
+          "ico": "04084063",
+          "box": "qa7425t"
+        }
+      ],
+      "counterparty": "CETIN a.s.",
+      "publisher": "Městská část Praha 8",
+      "publisherIco": "00063797"
+    },
+    {
+      "id": "40909203",
+      "idContract": "38490907",
+      "url": "https://smlouvy.gov.cz/smlouva/40909203",
+      "subject": "Dodávky originálního spotřebního materiálu k tiskárnám, kopírovacím strojům a multifunkčním zařízením",
+      "published": "2026-12-21",
+      "signed": "2026-12-21",
+      "valueCzk": 2800000,
+      "valueVatCzk": 2800000,
+      "valueNoVatCzk": 2314049.59,
+      "counterparties": [
+        {
+          "name": "VDC kancelářská technika s.r.o.",
+          "ico": "25607201",
+          "box": "b6u9xxx"
+        }
+      ],
+      "counterparty": "VDC kancelářská technika s.r.o.",
+      "publisher": "Městská část Praha 8",
+      "publisherIco": "00063797"
+    },
+    {
+      "id": "40854351",
+      "idContract": "38438311",
+      "url": "https://smlouvy.gov.cz/smlouva/40854351",
+      "subject": "Objednávka - monitory, TV, dokovací stanice, sety klávesnice a myš",
+      "published": "2026-12-17",
+      "signed": "2026-12-17",
+      "valueCzk": 105965.71,
+      "valueVatCzk": 105965.71,
+      "valueNoVatCzk": 87574.97,
+      "counterparties": [
+        {
+          "name": "GESTO COMPUTERS, spol. s r.o.",
+          "ico": "48034711",
+          "box": "8iu792x"
+        }
+      ],
+      "counterparty": "GESTO COMPUTERS, spol. s r.o.",
+      "publisher": "Městská část Praha 8",
+      "publisherIco": "00063797"
+    },
+    {
+      "id": "40853375",
+      "idContract": "38437367",
+      "url": "https://smlouvy.gov.cz/smlouva/40853375",
+      "subject": "2367_12_Oprava, výměna a reinstalace EZS_  15488",
+      "published": "2026-12-17",
+      "signed": "2026-12-17",
+      "valueCzk": 79265,
+      "valueVatCzk": null,
+      "valueNoVatCzk": 79265,
+      "counterparties": [
+        {
+          "name": "Tomáš Hykeš",
+          "ico": "62462326",
+          "box": ""
+        }
+      ],
+      "counterparty": "Tomáš Hykeš",
+      "publisher": "Městská část Praha 8",
+      "publisherIco": "00063797"
+    },
+    {
+      "id": "40853271",
+      "idContract": "38437271",
+      "url": "https://smlouvy.gov.cz/smlouva/40853271",
+      "subject": "2367_12_Oprava, výměna a reinstalace EZS_  15488",
+      "published": "2026-12-17",
+      "signed": "2026-12-17",
+      "valueCzk": 79265,
+      "valueVatCzk": null,
+      "valueNoVatCzk": 79265,
+      "counterparties": [
+        {
+          "name": "Tomáš Hykeš",
+          "ico": "62462326",
+          "box": ""
+        }
+      ],
+      "counterparty": "Tomáš Hykeš",
+      "publisher": "Městská část Praha 8",
+      "publisherIco": "00063797"
+    },
+    {
       "id": "40633002",
       "idContract": "38225870",
       "url": "https://smlouvy.gov.cz/smlouva/40633002",
@@ -138330,18 +138456,18 @@
       "valuedContracts": 6
     },
     {
+      "name": "GESTO COMPUTERS, spol. s r.o.",
+      "ico": "48034711",
+      "contracts": 78,
+      "knownValueCzk": 51321300.32000001,
+      "valuedContracts": 76
+    },
+    {
       "name": "CENTRAL GROUP Vltavská vyhlídka s.r.o.",
       "ico": "28162871",
       "contracts": 3,
       "knownValueCzk": 51310750,
       "valuedContracts": 2
-    },
-    {
-      "name": "GESTO COMPUTERS, spol. s r.o.",
-      "ico": "48034711",
-      "contracts": 77,
-      "knownValueCzk": 51215334.610000014,
-      "valuedContracts": 75
     },
     {
       "name": "Tredaton s.r.o.",
@@ -138477,6 +138603,13 @@
       "valuedContracts": 14
     },
     {
+      "name": "VDC kancelářská technika s.r.o.",
+      "ico": "25607201",
+      "contracts": 48,
+      "knownValueCzk": 26940484.24,
+      "valuedContracts": 46
+    },
+    {
       "name": "Bytové družstvo Vítkova 34",
       "ico": "02726378",
       "contracts": 1,
@@ -138524,13 +138657,6 @@
       "contracts": 2,
       "knownValueCzk": 24853539.92,
       "valuedContracts": 2
-    },
-    {
-      "name": "VDC kancelářská technika s.r.o.",
-      "ico": "25607201",
-      "contracts": 47,
-      "knownValueCzk": 24140484.24,
-      "valuedContracts": 45
     },
     {
       "name": "SJOT s.r.o.",
@@ -138638,18 +138764,18 @@
       "valuedContracts": 1
     },
     {
+      "name": "CETIN a.s.",
+      "ico": "04084063",
+      "contracts": 25,
+      "knownValueCzk": 15995751,
+      "valuedContracts": 4
+    },
+    {
       "name": "Technologie hlavního města Prahy, a.s.",
       "ico": "25672541",
       "contracts": 22,
       "knownValueCzk": 15980905.319999998,
       "valuedContracts": 20
-    },
-    {
-      "name": "CETIN a.s.",
-      "ico": "04084063",
-      "contracts": 24,
-      "knownValueCzk": 15976125,
-      "valuedContracts": 3
     },
     {
       "name": "Bytové družstvo Křižíkova 3",
@@ -138813,6 +138939,13 @@
       "valuedContracts": 3
     },
     {
+      "name": "MARBES CONSULTING s.r.o.",
+      "ico": "25212079",
+      "contracts": 26,
+      "knownValueCzk": 11453558,
+      "valuedContracts": 26
+    },
+    {
       "name": "ICZ a.s.",
       "ico": "25145444",
       "contracts": 13,
@@ -138832,13 +138965,6 @@
       "contracts": 2,
       "knownValueCzk": 11382082.8,
       "valuedContracts": 2
-    },
-    {
-      "name": "MARBES CONSULTING s.r.o.",
-      "ico": "25212079",
-      "contracts": 25,
-      "knownValueCzk": 11280981.75,
-      "valuedContracts": 25
     },
     {
       "name": "GARPEN ZAHRADNICKÁ spol. s r.o.",
@@ -141032,6 +141158,13 @@
       "valuedContracts": 1
     },
     {
+      "name": "Tomáš Hykeš",
+      "ico": "62462326",
+      "contracts": 19,
+      "knownValueCzk": 1818324.9,
+      "valuedContracts": 19
+    },
+    {
       "name": "MEDICROW s.r.o.",
       "ico": "03549186",
       "contracts": 4,
@@ -141191,13 +141324,6 @@
       "contracts": 6,
       "knownValueCzk": 1661820,
       "valuedContracts": 3
-    },
-    {
-      "name": "Tomáš Hykeš",
-      "ico": "62462326",
-      "contracts": 17,
-      "knownValueCzk": 1659794.9,
-      "valuedContracts": 17
     },
     {
       "name": "TENZE CZ s.r.o.",
@@ -150091,17 +150217,17 @@
     }
   ],
   "meta": {
-    "total": 6589,
+    "total": 6595,
     "complete": true,
     "historyComplete": true,
     "scope": "full-history",
     "dateFrom": "2007-05-09",
     "dateTo": "2026-12-31",
     "dateLabel": "celá historie Registru smluv",
-    "knownValueCzk": 6906725944.529996,
-    "valuedContracts": 5824,
+    "knownValueCzk": 6909982642.489995,
+    "valuedContracts": 5830,
     "partners": 1692,
-    "updated": "2026-12-06T14:31:12.116Z",
+    "updated": "2026-12-22T12:49:43.999Z",
     "source": "https://data.smlouvy.gov.cz/index.xml",
     "method": "official-live-search-daily-overlap",
     "dumps": 124,

@@ -66,26 +66,26 @@
   "resolutions": {
     "status": "data načtena",
     "count": 16188,
-    "updated": "2026-12-21T12:56:18.212Z",
+    "updated": "2026-12-22T12:39:34.325Z",
     "mode": "aktualizováno"
   },
   "voting": {
     "status": "data načtena",
     "count": 1274,
-    "updated": "2026-12-21T13:03:59.570Z",
+    "updated": "2026-12-22T12:45:52.534Z",
     "mode": "aktualizováno",
     "meetings": 55
   },
   "info106": {
     "status": "data načtena",
     "count": 1898,
-    "updated": "2026-12-21T13:01:16.837Z",
+    "updated": "2026-12-22T12:44:27.470Z",
     "mode": "aktualizováno"
   },
   "noticeboard": {
     "status": "data načtena",
-    "count": 70,
-    "updated": "2026-12-20T10:52:51.080Z",
+    "count": 72,
+    "updated": "2026-12-22T12:44:31.493Z",
     "mode": "aktualizováno"
   },
   "elections": {
@@ -102,8 +102,8 @@
   },
   "news": {
     "status": "data načtena",
-    "count": 3,
-    "updated": "2026-12-21T13:03:57.113Z",
+    "count": 4,
+    "updated": "2026-12-22T12:45:50.915Z",
     "mode": "aktualizováno",
     "feeds": 8,
     "listingPages": 3,
@@ -111,8 +111,14 @@
   },
   "contracts": {
     "status": "data načtena",
-    "count": 6589,
-    "updated": "2026-12-06T14:31:12.116Z",
+    "count": 6595,
+    "updated": "2026-12-22T12:49:43.999Z",
+    "mode": "aktualizováno"
+  },
+  "contractEntities": {
+    "status": "data načtena",
+    "count": 7600,
+    "updated": "2026-12-22T12:49:43.999Z",
     "mode": "aktualizováno"
   },
   "grants": {
