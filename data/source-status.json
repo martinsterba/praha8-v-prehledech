@@ -72,20 +72,20 @@
   "voting": {
     "status": "data načtena",
     "count": 1274,
-    "updated": "2027-01-01T13:44:32.738Z",
+    "updated": "2027-01-02T12:17:37.296Z",
     "mode": "aktualizováno",
     "meetings": 55
   },
   "info106": {
     "status": "data načtena",
     "count": 1898,
-    "updated": "2027-01-01T13:43:03.126Z",
+    "updated": "2027-01-02T12:15:45.597Z",
     "mode": "aktualizováno"
   },
   "noticeboard": {
     "status": "data načtena",
-    "count": 52,
-    "updated": "2027-01-01T13:43:06.999Z",
+    "count": 51,
+    "updated": "2027-01-02T12:15:49.309Z",
     "mode": "aktualizováno"
   },
   "elections": {
@@ -103,7 +103,7 @@
   "news": {
     "status": "data načtena",
     "count": 2,
-    "updated": "2027-01-01T13:44:30.505Z",
+    "updated": "2027-01-02T12:17:35.560Z",
     "mode": "aktualizováno",
     "feeds": 8,
     "listingPages": 3,
